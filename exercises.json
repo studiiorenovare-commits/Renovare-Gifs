@@ -1,0 +1,920 @@
+[
+  {
+    "id": 1,
+    "name": "Abdução sentada",
+    "level": "Iniciante",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo médio",
+    "howto": "Sentado, coloque a faixa acima dos joelhos. Afaste os joelhos sem inclinar o tronco e retorne devagar.",
+    "sets": "2–3 séries de 12–15",
+    "caution": "Mantenha os pés apoiados e evite impulsos.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "wmZkjhXn3Dk",
+      "start": 0,
+      "title": "Seated Hip Abduction",
+      "source": "Vergali — vídeo específico de abdução sentada com faixa"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ponte de glúteos",
+    "level": "Iniciante",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo máximo e core",
+    "howto": "Deitado, joelhos flexionados e faixa acima dos joelhos. Eleve o quadril contraindo os glúteos; desça com controle.",
+    "sets": "2–3 séries de 10–15",
+    "caution": "Evite arquear a lombar no topo.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "DOPYVuQ_Sa0",
+      "start": 151,
+      "title": "Glute Bridge — Mini Band",
+      "source": "ValeoFM — capítulo de ponte de glúteos"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Clamshell",
+    "level": "Iniciante",
+    "category": "Glúteos e quadril",
+    "muscle": "Rotadores externos do quadril",
+    "howto": "Deitado de lado, joelhos flexionados e pés juntos. Abra o joelho superior sem girar a pelve.",
+    "sets": "2–3 séries de 12 por lado",
+    "caution": "Mantenha o quadril empilhado.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "gB1FLJkAJOY",
+      "start": 0,
+      "title": "Side-Lying Clamshell",
+      "source": "Vergali — clamshell deitado com faixa"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Abdução em pé",
+    "level": "Iniciante",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo médio",
+    "howto": "Com apoio estável, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e retorne.",
+    "sets": "2 séries de 10–12 por lado",
+    "caution": "Não incline o tronco.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "Hdp9z8ULg8M",
+      "start": 0,
+      "title": "Mini Band Standing Hip Abduction",
+      "source": "QuickCoach — abdução em pé com mini band"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Extensão de joelho sentada",
+    "level": "Iniciante",
+    "category": "Pernas",
+    "muscle": "Quadríceps",
+    "howto": "Sentado em cadeira firme, posicione a faixa de forma segura conforme o ponto de ancoragem. Estenda o joelho e retorne lentamente.",
+    "sets": "2 séries de 10–12 por lado",
+    "caution": "Use resistência leve e não force a articulação.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "CtFr_U5D4NQ",
+      "start": 0,
+      "title": "Seated Knee Extensions",
+      "source": "UPEI — extensão de joelho sentada com resistência"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Elevação de panturrilha",
+    "level": "Iniciante",
+    "category": "Pernas",
+    "muscle": "Panturrilhas",
+    "howto": "Em pé, pés paralelos. Eleve os calcanhares, pause e desça lentamente. A faixa pode ficar acima dos joelhos para estimular alinhamento.",
+    "sets": "2–3 séries de 12–15",
+    "caution": "Use apoio se necessário.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "K_jsGgztcGU",
+      "start": 0,
+      "title": "Standing Calf Raise — The Proper Lift",
+      "source": "BPI Sports — demonstração do movimento de panturrilha sem mini band"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Rotação externa de ombros",
+    "level": "Iniciante",
+    "category": "Membros superiores",
+    "muscle": "Manguito rotador",
+    "howto": "Cotovelos junto ao tronco, faixa nas mãos. Afaste as mãos girando os ombros para fora e retorne.",
+    "sets": "2 séries de 12–15",
+    "caution": "Não afaste os cotovelos do corpo.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "DSo2YDocJVA",
+      "start": 0,
+      "title": "Mini band external shoulder rotation",
+      "source": "Ashley Borden Fitness — rotação externa com mini band"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Pull apart",
+    "level": "Iniciante",
+    "category": "Membros superiores",
+    "muscle": "Deltoides posteriores e parte superior das costas",
+    "howto": "Segure a faixa à frente na altura do peito. Afaste as mãos até aproximar as escápulas e retorne.",
+    "sets": "2 séries de 12–15",
+    "caution": "Mantenha ombros longe das orelhas.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "ZlDTAiLvjxg",
+      "start": 112,
+      "title": "Arms Pull Apart — Mini Band",
+      "source": "ValeoFM — capítulo de pull apart"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Caminhada lateral",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo médio",
+    "howto": "Faixa acima dos joelhos ou nos tornozelos. Flexione levemente quadris e joelhos e dê passos laterais controlados.",
+    "sets": "2–3 séries de 8–12 passos por lado",
+    "caution": "Não arraste os pés nem deixe os joelhos colapsarem.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "qfyhp1iq-FM",
+      "start": 0,
+      "title": "Mini Band Lateral Walk",
+      "source": "QuickCoach — caminhada lateral"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Monster walk",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteos e estabilizadores do quadril",
+    "howto": "Faixa nos tornozelos ou acima dos joelhos. Em semiagachamento, caminhe à frente e para trás mantendo tensão.",
+    "sets": "2–3 séries de 8–10 passos",
+    "caution": "Mantenha base estável.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "7Pc-pO6Ddro",
+      "start": 0,
+      "title": "Monster Walk",
+      "source": "Vergali — monster walk com faixa"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Agachamento com mini band",
+    "level": "Intermediário",
+    "category": "Pernas",
+    "muscle": "Quadríceps e glúteos",
+    "howto": "Faixa acima dos joelhos. Afaste levemente os joelhos, sente o quadril para trás e agache; suba controlando.",
+    "sets": "3 séries de 10–12",
+    "caution": "Joelhos acompanham a direção dos pés.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "2zAiiyHQkKM",
+      "start": 0,
+      "title": "NT Loop Mini Band Squat",
+      "source": "NT Loop — agachamento com mini band"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Agachamento com pulsação",
+    "level": "Intermediário",
+    "category": "Pernas",
+    "muscle": "Quadríceps e glúteos",
+    "howto": "Desça até amplitude confortável e faça pequenas flexões sem perder alinhamento; retorne à posição inicial.",
+    "sets": "2 séries de 10–12 pulsos",
+    "caution": "Não relaxe a tensão da faixa.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "2qw3mNxZbeI",
+      "start": 0,
+      "title": "Banded Squats",
+      "source": "UW-Green Bay UREC — agachamento com mini band e pulsação"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Coice em quatro apoios",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo máximo",
+    "howto": "Em quatro apoios, faixa acima dos joelhos. Leve um pé para trás e para cima mantendo joelho flexionado; retorne.",
+    "sets": "2–3 séries de 10–12 por lado",
+    "caution": "Evite rodar a pelve ou arquear a lombar.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "bl0VZ9bn2L4",
+      "start": 0,
+      "title": "Donkey Kick",
+      "source": "Vergali — donkey kick com faixa"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Fire hydrant",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo médio",
+    "howto": "Em quatro apoios, eleve um joelho lateralmente sem deslocar o tronco e retorne com controle.",
+    "sets": "2–3 séries de 10–12 por lado",
+    "caution": "Mantenha a coluna neutra.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "UgexEwPBCEM",
+      "start": 0,
+      "title": "NT Loop Mini Band Fire Hydrant",
+      "source": "NT Loop — fire hydrant com mini band"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Afundo reverso",
+    "level": "Intermediário",
+    "category": "Pernas",
+    "muscle": "Quadríceps e glúteos",
+    "howto": "Faixa acima dos joelhos. Dê um passo para trás, flexione os dois joelhos e retorne empurrando o chão.",
+    "sets": "2–3 séries de 8–10 por lado",
+    "caution": "Use apoio se precisar de equilíbrio.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "WTFSEhwRuQk",
+      "start": 0,
+      "title": "Mini Band Reverse Lunge",
+      "source": "QuickCoach — afundo reverso com mini band"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Dead bug com resistência",
+    "level": "Intermediário",
+    "category": "Core e abdômen",
+    "muscle": "Core profundo",
+    "howto": "Deitado, mantenha a lombar estável. Estenda braço e perna opostos contra a resistência sem perder o controle do tronco.",
+    "sets": "2 séries de 8–10 por lado",
+    "caution": "Reduza a amplitude se a lombar arquear.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "J7axDsvrmSo",
+      "start": 0,
+      "title": "Mini Band Resisted Dead Bug",
+      "source": "QuickCoach — dead bug com mini band"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Prancha com abertura de pernas",
+    "level": "Intermediário",
+    "category": "Core e abdômen",
+    "muscle": "Core e glúteos",
+    "howto": "Em prancha alta ou antebraços, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e alterne.",
+    "sets": "2 séries de 8–10 por lado",
+    "caution": "Evite balançar a pelve.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "GJwjCKu-weI",
+      "start": 745,
+      "title": "Unilateral Plank Open and Close — Mini Band",
+      "source": "Yangfit Brasil — capítulo 12:25; variação unilateral de abertura em prancha"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Rosca bíceps",
+    "level": "Intermediário",
+    "category": "Membros superiores",
+    "muscle": "Bíceps",
+    "howto": "Com a faixa presa sob os pés ou segura nas mãos, flexione os cotovelos e retorne lentamente.",
+    "sets": "2–3 séries de 10–15",
+    "caution": "Mantenha cotovelos próximos ao tronco.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "ZlDTAiLvjxg",
+      "start": 307,
+      "title": "Bicep Curls — Mini Band",
+      "source": "ValeoFM — capítulo de rosca bíceps"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Extensão de tríceps",
+    "level": "Intermediário",
+    "category": "Membros superiores",
+    "muscle": "Tríceps",
+    "howto": "Segure a faixa com tensão segura e estenda os cotovelos contra a resistência; retorne devagar.",
+    "sets": "2 séries de 10–12",
+    "caution": "Evite compensar com a lombar.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "WE5COXQMWu4",
+      "start": 127,
+      "title": "Tricep Extension — Mini Band",
+      "source": "ValeoFM — capítulo de extensão de tríceps"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Desenvolvimento de ombros",
+    "level": "Intermediário",
+    "category": "Membros superiores",
+    "muscle": "Deltoides",
+    "howto": "Com faixa sob os pés e mãos segurando as pontas, empurre as mãos para cima e retorne.",
+    "sets": "2 séries de 10–12",
+    "caution": "Use resistência leve e amplitude sem dor.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "_9fRbc_edcA",
+      "start": 0,
+      "title": "Mini Band Overhead Press",
+      "source": "Unbroken Fitness Solutions — desenvolvimento com mini band"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Ponte unilateral",
+    "level": "Avançado",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteos e estabilizadores do core",
+    "howto": "Deitado, uma perna apoiada e outra elevada. Eleve o quadril sem deixar a pelve girar; desça controlando.",
+    "sets": "2–3 séries de 8–10 por lado",
+    "caution": "Comece sem faixa se necessário.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "FHSqpmjAlxE",
+      "start": 0,
+      "title": "NT Loop Mini Band Single-leg Hip Bridge",
+      "source": "NT Loop — ponte unilateral"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Agachamento unilateral assistido",
+    "level": "Avançado",
+    "category": "Pernas",
+    "muscle": "Quadríceps e glúteos",
+    "howto": "Com apoio firme, realize agachamento em uma perna até amplitude controlada. A faixa acima dos joelhos pode dar feedback de alinhamento.",
+    "sets": "2 séries de 6–8 por lado",
+    "caution": "Priorize estabilidade; não force profundidade.",
+    "regression": "Use apoio firme e amplitude pequena; não faça sem avaliação de equilíbrio.",
+    "demo": {
+      "kind": "video",
+      "id": "QC2WFQMVsnc",
+      "start": 38,
+      "title": "Single Leg Box Squat — Mini Band",
+      "source": "ValeoFM — capítulo de agachamento unilateral para caixa"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Afundo cruzado",
+    "level": "Avançado",
+    "category": "Pernas",
+    "muscle": "Glúteos e quadríceps",
+    "howto": "Leve uma perna diagonalmente para trás, flexione os joelhos e retorne. Mantenha a pelve estável.",
+    "sets": "2–3 séries de 8 por lado",
+    "caution": "Use amplitude confortável.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "7SB_MFDEvt4",
+      "start": 0,
+      "title": "Curtsy Lunges: Exercise Demonstration",
+      "source": "Dr. Jacob Goodin — demonstração específica do afundo cruzado; sem mini band no vídeo"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Agachamento com salto",
+    "level": "Avançado",
+    "category": "Funcional",
+    "muscle": "Quadríceps, glúteos e panturrilhas",
+    "howto": "Com faixa acima dos joelhos, faça agachamento e salte baixo; aterrisse suavemente e estabilize.",
+    "sets": "2 séries de 6–8",
+    "caution": "Somente para alunos aptos a saltar e aterrissar com controle.",
+    "regression": "Versão sem salto: agache e suba elevando os calcanhares, se isso for confortável.",
+    "demo": {
+      "kind": "video",
+      "id": "GBWUSPetLmw",
+      "start": 0,
+      "title": "Mini Band Squat Jump Demo",
+      "source": "bStrong Personal Training — salto com mini band"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Prancha com abertura dinâmica",
+    "level": "Avançado",
+    "category": "Core e abdômen",
+    "muscle": "Core e glúteos",
+    "howto": "Em prancha alta, afaste alternadamente os pés contra a faixa sem girar o quadril.",
+    "sets": "2 séries de 8–10 por lado",
+    "caution": "Regresse apoiando os joelhos.",
+    "regression": "Para facilitar, faça em pé segurando uma cadeira ou retire a faixa.",
+    "demo": {
+      "kind": "video",
+      "id": "b5xv8kpfHG4",
+      "start": 1775,
+      "title": "Mini Band High Plank Jacks",
+      "source": "Jason Houston — capítulo 29:35; abertura dinâmica dos pés em prancha"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Bear crawl com mini band",
+    "level": "Avançado",
+    "category": "Funcional",
+    "muscle": "Core, ombros e quadril",
+    "howto": "Em quatro apoios com joelhos suspensos, avance mão e pé opostos em passos curtos mantendo o tronco estável.",
+    "sets": "2 séries de 6–8 passos",
+    "caution": "Comece sem faixa e em percurso curto.",
+    "regression": "Para facilitar, mantenha os joelhos no chão e retire a faixa.",
+    "demo": {
+      "kind": "video",
+      "id": "L29zQioXcgU",
+      "start": 0,
+      "title": "Banded Bear Crawl",
+      "source": "TrainingPeaks — demonstração de bear crawl com faixa acima dos joelhos"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Stiff unilateral",
+    "level": "Avançado",
+    "category": "Pernas",
+    "muscle": "Posterior de coxa e glúteos",
+    "howto": "Em uma perna, incline o tronco à frente enquanto a outra perna vai para trás. Retorne contraindo o glúteo.",
+    "sets": "2 séries de 8 por lado",
+    "caution": "Use apoio e faixa apenas se a montagem for segura.",
+    "regression": "Faça com uma mão apoiada em cadeira firme e sem faixa no início.",
+    "demo": {
+      "kind": "video",
+      "id": "Up85XvN5mJA",
+      "start": 0,
+      "title": "Resistance Band 1 Leg RDL",
+      "source": "Running with Bacon — stiff unilateral com faixa de resistência; não é mini loop"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Afundo lateral",
+    "level": "Avançado",
+    "category": "Pernas",
+    "muscle": "Adutores e glúteos",
+    "howto": "Dê um passo amplo para o lado, flexione o joelho dessa perna e mantenha a outra estendida; retorne.",
+    "sets": "2–3 séries de 8 por lado",
+    "caution": "Mantenha o pé apoiado e o joelho alinhado.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "DOPYVuQ_Sa0",
+      "start": 192,
+      "title": "Side Lunge — Mini Band",
+      "source": "ValeoFM — capítulo de afundo lateral"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Abdução de quadril deitado",
+    "level": "Iniciante",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo médio",
+    "howto": "Deitado de lado, faixa acima dos joelhos ou tornozelos. Eleve a perna superior sem girar o pé para cima.",
+    "sets": "2 séries de 12 por lado",
+    "caution": "Evite inclinar a pelve para trás.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "2QHeHxLsrZs",
+      "start": 0,
+      "title": "Side-Lying Hip Abduction",
+      "source": "Vergali — abdução de quadril deitado com faixa"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Extensão de quadril em pé",
+    "level": "Iniciante",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo máximo",
+    "howto": "Com apoio, faixa nos tornozelos. Leve uma perna para trás sem arquear a lombar e retorne.",
+    "sets": "2 séries de 10–12 por lado",
+    "caution": "Movimento curto e controlado.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "DOPYVuQ_Sa0",
+      "start": 126,
+      "title": "Standing Kickback — Mini Band",
+      "source": "ValeoFM — capítulo de extensão de quadril em pé"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Marcha com mini band",
+    "level": "Iniciante",
+    "category": "Mobilidade e estabilidade",
+    "muscle": "Flexores do quadril e core",
+    "howto": "Faixa acima dos joelhos. Eleve alternadamente os joelhos mantendo tronco ereto e tensão leve.",
+    "sets": "2 séries de 30–40 segundos",
+    "caution": "Use apoio próximo se necessário.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "QC2WFQMVsnc",
+      "start": 10,
+      "title": "Marching — Mini Band",
+      "source": "ValeoFM — capítulo de marcha com mini band"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Passo diagonal",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteos e estabilizadores",
+    "howto": "Com faixa nos tornozelos, dê passos diagonais à frente e retorne mantendo joelhos alinhados.",
+    "sets": "2 séries de 8 passos por direção",
+    "caution": "Evite cruzar os pés.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "QC2WFQMVsnc",
+      "start": 53,
+      "title": "Linear Diagonal Walking — Mini Band",
+      "source": "ValeoFM — caminhada diagonal linear"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Ponte com abdução",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo máximo e médio",
+    "howto": "Na ponte, mantenha quadril elevado e abra os joelhos contra a faixa; feche sem perder a posição.",
+    "sets": "2–3 séries de 10–12",
+    "caution": "Não deixe o quadril cair.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "yh3PvMb2ohs",
+      "start": 0,
+      "title": "Glute Bridge with Abduction",
+      "source": "Vergali — ponte de glúteos com abdução"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Ponte com marcha",
+    "level": "Intermediário",
+    "category": "Core e abdômen",
+    "muscle": "Glúteos e core",
+    "howto": "Mantenha a ponte elevada e retire um pé do chão por vez, alternando sem inclinar a pelve.",
+    "sets": "2 séries de 8 por lado",
+    "caution": "Regresse para ponte bilateral.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "EkOpRYgC7MI",
+      "start": 0,
+      "title": "NT Loop Mini Band Hip Lift March",
+      "source": "NT Loop — elevação de quadril com marcha"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Agachamento isométrico",
+    "level": "Intermediário",
+    "category": "Pernas",
+    "muscle": "Quadríceps e glúteos",
+    "howto": "Desça até uma posição confortável e sustente, mantendo pressão suave dos joelhos contra a faixa.",
+    "sets": "2–3 séries de 20–30 segundos",
+    "caution": "Respire continuamente.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "B1-hZqV0ZZg",
+      "start": 1003,
+      "title": "Isometric Chair with Abduction — Mini Band",
+      "source": "Yangfit Brasil — capítulo 16:43; isometria na cadeira com abdução"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Abdução em quatro apoios com extensão",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteos",
+    "howto": "Em quatro apoios, abra o joelho e estenda parcialmente a perna; retorne com controle.",
+    "sets": "2 séries de 8–10 por lado",
+    "caution": "Evite rotação do tronco.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "_qnEX4kPvsw",
+      "start": 0,
+      "title": "NT Loop Mini Band Quadruped Straight Leg Hip Abduction",
+      "source": "NT Loop — abdução de quadril em quatro apoios com perna estendida"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Prancha lateral com abdução",
+    "level": "Avançado",
+    "category": "Core e abdômen",
+    "muscle": "Oblíquos e glúteo médio",
+    "howto": "Em prancha lateral adaptada ou completa, eleve a perna superior contra a faixa e retorne.",
+    "sets": "2 séries de 6–8 por lado",
+    "caution": "Faça a versão com joelho apoiado se necessário.",
+    "regression": "Comece com joelho de baixo apoiado; use apoio e supervisão.",
+    "demo": {
+      "kind": "video",
+      "id": "c1YG7R5SrkM",
+      "start": 0,
+      "title": "How to Side Plank with Hip Abduction: Mini Band Glute Abs Exercise",
+      "source": "Nick Tumminello — prancha lateral com abdução"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Mountain climber com faixa",
+    "level": "Avançado",
+    "category": "Funcional",
+    "muscle": "Core e flexores do quadril",
+    "howto": "Em prancha alta, alterne joelhos em direção ao peito mantendo a faixa nos pés ou tornozelos e o tronco firme.",
+    "sets": "2 séries de 20–30 segundos",
+    "caution": "Não deixe a lombar afundar.",
+    "regression": "Alternativa mais simples: em pé, eleve os joelhos alternadamente com apoio próximo.",
+    "demo": {
+      "kind": "video",
+      "id": "DOPYVuQ_Sa0",
+      "start": 228,
+      "title": "Mountain Climbers — Mini Band",
+      "source": "ValeoFM — capítulo de mountain climber"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Flexão de braço com faixa",
+    "level": "Avançado",
+    "category": "Membros superiores",
+    "muscle": "Peitoral, tríceps e core",
+    "howto": "A faixa pode ser posicionada nas costas e segura sob as mãos, somente se estável. Faça flexão controlada.",
+    "sets": "2 séries de 6–10",
+    "caution": "Use versão com joelhos apoiados e confira a faixa.",
+    "regression": "Alternativa mais simples: flexão na parede, sem faixa.",
+    "demo": {
+      "kind": "video",
+      "id": "nRWlyfYfRjg",
+      "start": 0,
+      "title": "Mini Band Activated Push Ups",
+      "source": "BarBend — demonstração específica de flexão com mini band nos punhos"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Remada sentada com faixa",
+    "level": "Iniciante",
+    "category": "Membros superiores",
+    "muscle": "Costas e bíceps",
+    "howto": "Sentado, passe a faixa pelos pés com pegada firme. Puxe cotovelos para trás e retorne lentamente.",
+    "sets": "2–3 séries de 12",
+    "caution": "Não arredonde a lombar; confira a fixação.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "ZlDTAiLvjxg",
+      "start": 254,
+      "title": "Seated Low Row — Mini Band",
+      "source": "ValeoFM — capítulo de remada baixa sentada"
+    }
+  },
+  {
+    "id": 41,
+    "name": "Remada alta aberta",
+    "level": "Intermediário",
+    "category": "Membros superiores",
+    "muscle": "Deltoides posteriores e costas",
+    "howto": "Segure a faixa à frente e puxe as mãos para trás e para fora, aproximando as escápulas.",
+    "sets": "2 séries de 12",
+    "caution": "Evite elevar os ombros.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "Pq6lHKqaLSk",
+      "start": 0,
+      "title": "Resistance Band High Row",
+      "source": "Tony Irwin — demonstração específica de remada alta; usa faixa longa ancorada, não mini band"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Press de peito sentado",
+    "level": "Intermediário",
+    "category": "Membros superiores",
+    "muscle": "Peitoral e tríceps",
+    "howto": "Passe a faixa atrás das costas, segure as pontas e empurre as mãos à frente; retorne controlando.",
+    "sets": "2 séries de 10–12",
+    "caution": "Não use faixa danificada ou escorregadia.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "BC5b_K1ZkLU",
+      "start": 0,
+      "title": "Seated Resistance Band Chest Press",
+      "source": "CreekTV — demonstração específica do press de peito sentado; usa faixa longa, não mini band"
+    }
+  },
+  {
+    "id": 43,
+    "name": "Elevação lateral de braços",
+    "level": "Intermediário",
+    "category": "Membros superiores",
+    "muscle": "Deltoides",
+    "howto": "Com faixa sob os pés e mãos segurando as pontas, eleve os braços lateralmente até amplitude confortável.",
+    "sets": "2 séries de 10",
+    "caution": "Mantenha cotovelos levemente flexionados.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "DPWciUzPOJM",
+      "start": 33,
+      "title": "Arm Bent Lateral Raise — Mini Band",
+      "source": "ValeoFM — capítulo de elevação lateral com cotovelos flexionados"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Rotação de tronco em pé",
+    "level": "Intermediário",
+    "category": "Core e abdômen",
+    "muscle": "Oblíquos",
+    "howto": "Segure a faixa com tensão leve e gire o tronco em amplitude controlada, mantendo quadris estáveis.",
+    "sets": "2 séries de 10 por lado",
+    "caution": "Não force a rotação lombar.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "_fnFLJg4emM",
+      "start": 0,
+      "title": "Standing Trunk Rotation with Band",
+      "source": "Next Level Physical Therapy — rotação de tronco em pé; usa faixa de resistência ancorada"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Passada lateral em semiagachamento",
+    "level": "Intermediário",
+    "category": "Funcional",
+    "muscle": "Glúteos e quadríceps",
+    "howto": "Com faixa acima dos joelhos, mantenha semiagachamento e alterne passos laterais mantendo a tensão.",
+    "sets": "2 séries de 8 passos por lado",
+    "caution": "Tronco estável e passos curtos.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "Sca9Rch17qg",
+      "start": 0,
+      "title": "Mini Band Lateral Squat Walk",
+      "source": "Claire Donahoe — caminhada lateral em semiagachamento"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Agachamento com elevação de joelho",
+    "level": "Avançado",
+    "category": "Funcional",
+    "muscle": "Glúteos, quadríceps e core",
+    "howto": "Faça um agachamento e, ao subir, eleve um joelho contra a resistência. Alterne os lados.",
+    "sets": "2 séries de 8 por lado",
+    "caution": "Controle o equilíbrio antes de acelerar.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "b5xv8kpfHG4",
+      "start": 1115,
+      "title": "Mini band squat w/ alternating leg lift",
+      "source": "Jason Houston — capítulo 18:35; agachamento alternando elevação da perna"
+    }
+  },
+  {
+    "id": 47,
+    "name": "Skater step com faixa",
+    "level": "Avançado",
+    "category": "Funcional",
+    "muscle": "Glúteos e estabilizadores",
+    "howto": "Faça deslocamentos laterais alternados com aterrissagem controlada, mantendo a faixa nos tornozelos.",
+    "sets": "2 séries de 20 segundos",
+    "caution": "Comece sem salto.",
+    "regression": "Comece com passos laterais sem salto e com apoio próximo.",
+    "demo": {
+      "kind": "video",
+      "id": "aaW67Wikjig",
+      "start": 0,
+      "title": "Mini Band Skater Jumps — No Foot Landing",
+      "source": "QuickCoach — skater jump com mini band; versão com salto, avançada"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Agachamento sumô com faixa",
+    "level": "Intermediário",
+    "category": "Pernas",
+    "muscle": "Adutores e glúteos",
+    "howto": "Pés afastados e pontas levemente abertas, faixa acima dos joelhos. Agache mantendo joelhos alinhados.",
+    "sets": "3 séries de 10–12",
+    "caution": "Não force a abertura dos pés.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "HP5ZF0yCkJs",
+      "start": 197,
+      "title": "Resistance Band Sumo Squat",
+      "source": "Total Body Training — capítulo 3:17; sumô com mini band"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Abdução em pé com pausa",
+    "level": "Intermediário",
+    "category": "Glúteos e quadril",
+    "muscle": "Glúteo médio",
+    "howto": "Afaste a perna lateralmente contra a faixa, segure 2 segundos e retorne lentamente.",
+    "sets": "2 séries de 10 por lado",
+    "caution": "Evite inclinar o tronco.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "Hdp9z8ULg8M",
+      "start": 0,
+      "title": "Mini Band Standing Hip Abduction",
+      "source": "QuickCoach — abdução em pé; a pausa pode ser aplicada conforme orientação escrita"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Agachamento lateral alternado",
+    "level": "Avançado",
+    "category": "Funcional",
+    "muscle": "Quadríceps, adutores e glúteos",
+    "howto": "Alterne agachamentos laterais de um lado para o outro, mantendo controle e resistência da faixa.",
+    "sets": "2 séries de 8 por lado",
+    "caution": "Reduza a amplitude se perder alinhamento.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "QC2WFQMVsnc",
+      "start": 83,
+      "title": "Lateral Squat — Mini Band",
+      "source": "ValeoFM — capítulo de agachamento lateral"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Prancha com toque no ombro",
+    "level": "Avançado",
+    "category": "Core e abdômen",
+    "muscle": "Core e estabilizadores dos ombros",
+    "howto": "Em prancha alta, toque uma mão no ombro oposto alternadamente sem balançar a pelve. A faixa pode ficar acima dos joelhos para desafio adicional.",
+    "sets": "2 séries de 8–12 toques",
+    "caution": "Afaste os pés para ampliar a base.",
+    "regression": "",
+    "demo": {
+      "kind": "video",
+      "id": "DOPYVuQ_Sa0",
+      "start": 257,
+      "title": "Planks with Taps — Mini Band",
+      "source": "ValeoFM — capítulo de prancha com toques"
+    }
+  }
+]

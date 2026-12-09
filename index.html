@@ -1,39 +1,521 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173f34"><meta name="description" content="Biblioteca RENOVARE de exercícios com mini band, com demonstrações em vídeo e orientações simples."><title>RENOVARE | Biblioteca Mini Band</title>
-<style>
-:root{--green:#173f34;--green2:#235b4c;--mint:#e2efe8;--ink:#172820;--muted:#52645a;--line:#cbd8d0;--paper:#f6f8f6;--gold:#fff4d9;--goldline:#dfc27d}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.55 Arial,Helvetica,sans-serif}.hero{background:var(--green);color:#fff;padding:30px 18px 26px;text-align:center}.brand{font-weight:800;letter-spacing:.18em;font-size:17px}.hero h1{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:12px 0 6px}.hero p{font-size:19px;margin:0;color:#edf7f1}.wrap{max-width:1180px;margin:0 auto;padding:22px 16px 56px}.intro{font-size:19px;max-width:900px;margin:0 auto 18px}.notice{background:#edf5ef;border-left:6px solid var(--green2);padding:15px 17px;border-radius:10px;margin:18px 0;font-size:17px}.notice strong{display:block;font-size:19px;margin-bottom:3px}.toolbar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin:22px 0 12px}.field label{display:block;font-weight:700;font-size:17px;margin-bottom:6px}.toolbar input,.toolbar select{width:100%;min-height:58px;padding:13px 14px;border:2px solid #aabbb0;border-radius:12px;background:#fff;font-size:19px;color:var(--ink)}.stats{font-size:16px;color:var(--muted);margin:12px 0 16px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 2px 8px #173f3410;min-width:0}.cardtop{display:flex;justify-content:space-between;align-items:center;gap:10px}.num{font-weight:700;color:#52645a;font-size:14px}.pill{display:inline-block;background:var(--mint);color:#174535;border-radius:30px;padding:5px 11px;font-size:14px;font-weight:700}.card h2{font-size:22px;line-height:1.25;margin:11px 0 5px}.meta{font-size:16px;color:var(--muted);margin:0 0 12px}.videoBox{margin:12px 0 14px}.videoTag{display:inline-block;font-size:14px;font-weight:700;padding:5px 10px;background:#edf5ef;color:#194d3d;border-radius:30px;margin-bottom:9px}.videoTag.search{background:#fff4d9;color:#654b16}.videoAction{display:flex;flex-direction:column;gap:8px}.btn{display:flex;align-items:center;justify-content:center;min-height:58px;text-align:center;padding:13px 16px;border-radius:12px;background:var(--green);color:#fff;text-decoration:none;font-size:19px;font-weight:700;border:0;cursor:pointer}.btn.secondary{background:#fff;color:var(--green);border:2px solid var(--green)}.btn:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid #e5b84f;outline-offset:2px}.player{position:relative;width:100%;aspect-ratio:16/9;background:#101a16;border-radius:12px;overflow:hidden}.player iframe{width:100%;height:100%;border:0}.videoLink{font-size:16px;color:var(--green2);font-weight:700;display:inline-block;padding:8px 2px}.howto{border-top:1px solid #e1e9e3;margin-top:14px;padding-top:12px}.howto summary{cursor:pointer;font-size:19px;color:var(--green);font-weight:700;padding:8px 0;min-height:48px}.howto p{font-size:18px;margin:8px 0}.howto .muted{color:var(--muted);font-size:16px}.regression{background:#f2f6f3;border-radius:9px;padding:10px 12px;margin-top:10px}.care{background:var(--gold);border:1px solid var(--goldline);border-radius:9px;padding:10px 12px;margin-top:10px;font-size:16px}.empty{padding:24px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:18px}.footer{text-align:center;color:var(--muted);font-size:15px;margin:28px auto 0;max-width:850px}.sourceNote{font-size:14px;color:#5a675f;margin-top:12px}@media(max-width:760px){body{font-size:18px}.hero{padding:25px 15px}.wrap{padding:18px 12px 38px}.toolbar{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.card{padding:16px}.card h2{font-size:22px}.btn{min-height:62px}.toolbar input,.toolbar select{font-size:18px;min-height:60px}}@media(min-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style></head><body>
-<header class="hero"><div class="brand">RENOVARE</div><h1>BIBLIOTECA DE EXERCÍCIOS</h1><p>MINI BAND • Vídeos de demonstração com pessoas reais</p></header>
-<main class="wrap">
-<p class="intro"><strong>Bem-vindo(a)!</strong> Escolha um exercício, assista à demonstração e leia as orientações. Use os filtros para encontrar movimentos por nível ou região do corpo.</p>
-<div class="notice"><strong>Como usar esta biblioteca</strong>Toque em <b>Assistir demonstração</b> para abrir o vídeo dentro da ficha. Alguns vídeos começam diretamente no trecho do exercício. Leia a observação logo abaixo do vídeo: quando a demonstração usa uma faixa diferente da mini band ou mostra uma variação, isso estará indicado.</div>
-<div class="toolbar"><div class="field"><label for="search">Buscar exercício</label><input id="search" type="search" placeholder="Digite o nome do exercício ou músculo"></div><div class="field"><label for="level">Nível</label><select id="level"><option value="">Todos os níveis</option><option>Iniciante</option><option>Intermediário</option><option>Avançado</option></select></div><div class="field"><label for="category">Região do corpo</label><select id="category"><option value="">Todas as regiões</option><option>Glúteos e quadril</option><option>Pernas</option><option>Core e abdômen</option><option>Membros superiores</option><option>Mobilidade e estabilidade</option><option>Funcional</option></select></div></div>
-<p class="stats" id="count" aria-live="polite"></p><section class="grid" id="cards"></section>
-<div class="notice"><strong>Cuidados importantes</strong>Esta biblioteca é um material de apoio e não substitui avaliação ou acompanhamento profissional. Para alunos idosos ou iniciantes, escolha exercícios de acordo com mobilidade, equilíbrio, histórico e capacidade individual. Use apoio firme quando necessário, comece com resistência leve e interrompa se houver dor, tontura ou mal-estar. Verifique a faixa antes do uso.</div>
-<div class="footer">RENOVARE • Biblioteca Mini Band<br>As demonstrações em vídeo pertencem aos respectivos canais/autores do YouTube. A RENOVARE não é autora desses vídeos nem garante disponibilidade permanente dos links.<div class="sourceNote">Alguns exercícios desta biblioteca são progressões avançadas; não devem ser apresentados como adequados a todos os alunos.</div></div>
-</main>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b392c">
+  <meta name="description" content="Biblioteca digital RENOVARE: exercícios, vídeos demonstrativos e orientações simples para treinar com mais confiança.">
+  <title>RENOVARE | Biblioteca de Exercícios</title>
+  <style>
+    :root{
+      --forest:#0b392c;--forest-2:#14543f;--leaf:#287653;--lime:#d8e7a9;
+      --sand:#eee3d2;--sand-2:#f7f1e7;--paper:#fffdf8;--white:#fff;
+      --ink:#17352b;--muted:#627168;--line:#e2ded4;--gold:#e9bd62;
+      --shadow:0 9px 28px rgba(11,57,44,.09);--radius:20px;
+      --body:16px;--card-title:21px;--button-height:48px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:var(--body);line-height:1.5}
+    button,input,select{font:inherit}
+    button,a,summary,select,input{touch-action:manipulation}
+    a{color:inherit}
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d79c30;outline-offset:3px}
+    .skip-link{position:absolute;left:-9999px;top:10px;background:#fff;padding:12px 16px;z-index:1000;border-radius:10px}
+    .skip-link:focus{left:10px}
+    .hidden{display:none!important}
+
+    /* Tela de escolha de acessibilidade — exibida antes do conteúdo */
+    .welcome-screen{min-height:100svh;background:linear-gradient(135deg,#092f24 0%,#14543f 56%,#244e3a 100%);display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;color:#fff}
+    .welcome-screen:before,.welcome-screen:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+    .welcome-screen:before{width:650px;height:650px;right:-240px;top:-280px}
+    .welcome-screen:after{width:500px;height:500px;left:-240px;bottom:-270px}
+    .welcome-card{position:relative;z-index:1;width:min(760px,100%);background:#fffdf8;color:var(--ink);border-radius:28px;box-shadow:0 24px 80px #001b1280;padding:clamp(24px,5vw,54px);text-align:center}
+    .welcome-brand{font-weight:900;letter-spacing:.22em;color:var(--forest);font-size:17px}
+    .brand-mark{display:inline-grid;place-items:center;width:42px;height:42px;border:2px solid var(--forest);border-radius:13px;font-weight:900;font-size:22px;margin:0 auto 12px;transform:rotate(-5deg)}
+    .welcome-card h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:15px 0 12px;color:var(--forest)}
+    .welcome-card .lead{font-size:clamp(17px,2.3vw,21px);max-width:580px;margin:0 auto 25px;color:#516158}
+    .choice-question{font-size:20px;font-weight:800;margin:28px 0 16px}
+    .choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+    .choice-btn{min-height:112px;border:2px solid var(--forest);border-radius:18px;background:var(--forest);color:#fff;padding:18px;cursor:pointer;font-weight:800;font-size:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;transition:transform .15s,background .15s}
+    .choice-btn:hover{transform:translateY(-2px);background:var(--forest-2)}
+    .choice-btn.secondary{background:#fff;color:var(--forest)}
+    .choice-btn.secondary:hover{background:#eef4ed}
+    .choice-icon{font-size:27px;line-height:1}
+    .welcome-note{color:#6b766e;font-size:14px;margin:18px 0 0}
+    .privacy-note{display:flex;gap:8px;justify-content:center;align-items:center;color:#6b766e;font-size:13px;margin-top:22px}
+
+    /* Cabeçalho / layout normal */
+    .site-header{background:var(--forest);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 4px 18px #001b1233}
+    .header-inner{max-width:1440px;margin:auto;padding:0 28px;min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:max-content}
+    .brand-symbol{width:42px;height:42px;border:2px solid rgba(255,255,255,.86);border-radius:13px;display:grid;place-items:center;font-weight:900;font-size:22px;transform:rotate(-5deg)}
+    .brand-text{display:flex;flex-direction:column;line-height:1.02}
+    .brand-text strong{font-size:21px;letter-spacing:.14em}
+    .brand-text small{font-size:9px;letter-spacing:.16em;color:#d2e2d8;margin-top:5px}
+    .nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+    .nav button,.mode-toggle{border:0;background:transparent;color:#edf5ef;padding:11px 13px;border-radius:11px;font-size:15px;font-weight:700;cursor:pointer;min-height:44px}
+    .nav button:hover,.nav button[aria-current="page"]{background:#1d6349;color:#fff}
+    .mode-toggle{border:1px solid #72917e;background:#ffffff12}
+    .mobile-menu{display:none}
+
+    .hero{background:var(--sand-2);position:relative;overflow:hidden}
+    .hero-inner{max-width:1440px;margin:auto;min-height:245px;display:grid;grid-template-columns:1fr 1.12fr;align-items:stretch}
+    .hero-copy{padding:40px 42px 34px 54px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+    .eyebrow{font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--leaf)}
+    .hero h1{font-size:clamp(36px,4vw,58px);line-height:1.02;letter-spacing:-.04em;margin:12px 0;color:var(--forest);max-width:600px}
+    .hero p{font-size:19px;line-height:1.4;color:#43584c;margin:0;max-width:520px}
+    .hero-visual{min-height:245px;background:#d4ddc8 url('assets/hero-renovare.jpg') center 47%/cover no-repeat;position:relative}
+    .hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--sand-2),transparent 27%)}
+    .hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+    .primary-btn,.outline-btn{min-height:48px;padding:12px 18px;border-radius:12px;border:2px solid var(--forest);background:var(--forest);color:#fff;text-decoration:none;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+    .outline-btn{background:transparent;color:var(--forest)}
+    .primary-btn:hover{background:var(--forest-2)}
+    .outline-btn:hover{background:#e9eee5}
+
+    .main-wrap{max-width:1440px;margin:auto;padding:22px 28px 64px}
+    .section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:10px 0 15px}
+    .section-heading h2{font-size:25px;line-height:1.15;color:var(--forest);margin:0}
+    .section-heading p{color:var(--muted);margin:4px 0 0;font-size:14px}
+    .category-row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin:14px 0 20px}
+    .category-btn{border:1px solid #e4ddcf;background:#f4ecdf;border-radius:15px;min-height:80px;padding:10px 8px;color:var(--ink);font-weight:800;cursor:pointer;display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center;text-align:center;font-size:13px}
+    .category-btn .cat-icon{font-size:24px;line-height:1.1}
+    .category-btn:hover,.category-btn.active{background:var(--forest);border-color:var(--forest);color:#fff}
+    .filters{display:grid;grid-template-columns:minmax(220px,2fr) minmax(150px,1fr) minmax(175px,1fr) auto;gap:12px;align-items:end;padding:15px;background:#f7f4ec;border:1px solid #e5dfd3;border-radius:18px}
+    .field label{display:block;font-size:13px;font-weight:800;margin-bottom:6px;color:#41554a}
+    .field input,.field select{width:100%;height:49px;border-radius:11px;border:1px solid #c9d1c9;background:#fff;padding:0 13px;color:var(--ink);font-size:15px}
+    .clear-btn{height:49px;border:1px solid #8ba092;border-radius:11px;background:#fff;color:var(--forest);padding:0 14px;font-weight:800;cursor:pointer}
+    .results-line{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 2px 13px;color:#52645a;font-size:14px}
+    .results-line strong{color:var(--forest)}
+    .exercise-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+    .exercise-card{background:#fff;border:1px solid #e7e2d8;border-radius:17px;overflow:hidden;box-shadow:0 5px 16px #102e2010;display:flex;flex-direction:column;min-width:0;transition:transform .15s,box-shadow .15s}
+    .exercise-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+    .thumb-wrap{position:relative;aspect-ratio:16/9;background:#e8e9e3;overflow:hidden}
+    .thumb{width:100%;height:100%;object-fit:cover;display:block}
+    .thumb-fallback{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,#dce7db,#f4ead9);color:#315341;font-size:44px}
+    .play-overlay{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent,#0003)}
+    .play-btn{border:0;border-radius:50%;width:58px;height:58px;background:#fff;color:var(--forest);font-size:22px;box-shadow:0 3px 14px #0004;cursor:pointer}
+    .duration-label{position:absolute;right:9px;bottom:9px;background:#12251dcc;color:#fff;border-radius:6px;padding:3px 7px;font-size:11px}
+    .card-body{padding:15px 15px 14px;display:flex;flex-direction:column;flex:1}
+    .card-meta-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .exercise-number{font-size:11px;color:#778279;font-weight:800;letter-spacing:.08em}
+    .level-pill{border-radius:30px;padding:4px 9px;background:#e4eee6;color:#1a553e;font-size:11px;font-weight:800;white-space:nowrap}
+    .exercise-card h3{font-size:var(--card-title);line-height:1.2;margin:10px 0 5px;color:#17392c}
+    .muscle-line{font-size:13px;color:#66736b;margin:0 0 11px;min-height:20px}
+    .tag-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto}
+    .tag{font-size:11px;background:#f1eee6;color:#4e5e53;padding:4px 8px;border-radius:20px}
+    .card-actions{display:flex;align-items:center;gap:8px;margin-top:13px}
+    .watch-btn{flex:1;border:0;border-radius:10px;background:var(--forest);color:#fff;min-height:44px;padding:9px 12px;font-size:14px;font-weight:800;cursor:pointer}
+    .watch-btn:hover{background:var(--forest-2)}
+    .favorite-btn{width:44px;height:44px;border:1px solid #c9d3ca;border-radius:10px;background:#fff;color:var(--forest);font-size:20px;cursor:pointer}
+    .favorite-btn[aria-pressed="true"]{background:#f7e9e4;color:#9f3c2d;border-color:#e4b7ab}
+    .card-details{margin:12px 0 0;border-top:1px solid #ece9e1;padding-top:10px}
+    .card-details summary{font-size:13px;color:var(--forest);font-weight:800;cursor:pointer;padding:5px 0}
+    .detail-copy{font-size:14px;color:#46584d;margin:8px 0}
+    .detail-label{font-weight:800;color:var(--forest)}
+    .care-box{background:#fff6e4;border-left:3px solid #d5a64a;padding:9px 10px;margin-top:8px;border-radius:0 8px 8px 0;font-size:13px;color:#5e4a22}
+    .speech-btn{background:#eef4ee;border:1px solid #c9d8ca;border-radius:9px;padding:9px 11px;color:var(--forest);font-weight:800;font-size:13px;cursor:pointer;margin-top:8px}
+    .inline-player{aspect-ratio:16/9;width:100%;border:0;border-radius:12px;background:#14251d;margin-top:10px}
+    .inline-player.video-expanded{display:block;margin:0;min-height:180px}
+    .empty-state{padding:28px;border:1px dashed #b9c8bb;border-radius:16px;text-align:center;background:#fff;color:#52645a;grid-column:1/-1}
+
+    /* Views */
+    .content-view{min-height:42vh}
+    .panel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0}
+    .info-panel{background:#fff;border:1px solid #e7e2d8;border-radius:17px;padding:22px;box-shadow:0 5px 16px #102e2010}
+    .info-panel .panel-icon{font-size:27px}
+    .info-panel h3{font-size:20px;color:var(--forest);margin:9px 0 7px}
+    .info-panel p{color:#5b6a60;margin:0 0 12px;font-size:14px}
+    .info-panel button{border:0;background:var(--forest);color:#fff;border-radius:10px;min-height:42px;padding:9px 13px;font-weight:800;cursor:pointer}
+    .program-label{display:inline-block;background:#e9f0e6;color:#23543d;border-radius:20px;padding:4px 9px;font-size:12px;font-weight:800;margin-bottom:8px}
+    .about-hero{background:var(--forest);color:#fff;border-radius:20px;padding:30px;margin:12px 0 22px}
+    .about-hero h2{font-size:30px;margin:0 0 8px}
+    .about-hero p{max-width:800px;color:#e0ece4;margin:0}
+    .modality-list{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .modality{padding:17px;background:#f2ecdf;border-radius:14px;text-align:center;font-weight:800;color:var(--forest)}
+    .modality span{display:block;font-size:26px;margin-bottom:7px}
+    .footer{background:#092f24;color:#e5eee7;padding:30px 24px;text-align:center}
+    .footer strong{letter-spacing:.15em}
+    .footer p{font-size:13px;color:#c6d7cb;margin:8px auto 0;max-width:780px}
+
+    /* Modo visual simplificado */
+    body.simple-mode{--body:21px;--card-title:27px;--button-height:62px;background:#fff;color:#101f18}
+    body.simple-mode .header-inner{padding:12px 22px;min-height:84px}
+    body.simple-mode .brand-text strong{font-size:24px}
+    body.simple-mode .nav button,body.simple-mode .mode-toggle{font-size:18px;min-height:54px}
+    body.simple-mode .hero-inner{grid-template-columns:1fr .72fr;min-height:215px}
+    body.simple-mode .hero-copy{padding:34px 30px}
+    body.simple-mode .hero h1{font-size:clamp(38px,5vw,56px)}
+    body.simple-mode .hero p{font-size:23px}
+    body.simple-mode .category-row{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    body.simple-mode .category-btn{min-height:94px;font-size:17px;border:2px solid #b8c5ba}
+    body.simple-mode .category-btn .cat-icon{font-size:30px}
+    body.simple-mode .filters{grid-template-columns:1fr 1fr;gap:14px;padding:18px}
+    body.simple-mode .field label{font-size:18px}
+    body.simple-mode .field input,body.simple-mode .field select{height:62px;font-size:20px;border:2px solid #89998f}
+    body.simple-mode .clear-btn{height:62px;font-size:18px}
+    body.simple-mode .exercise-grid{grid-template-columns:1fr;max-width:900px;margin:0 auto;gap:18px}
+    body.simple-mode .exercise-card{border:2px solid #cbd6cb;border-radius:18px;box-shadow:none}
+    body.simple-mode .thumb-wrap{aspect-ratio:16/8}
+    body.simple-mode .card-body{padding:22px}
+    body.simple-mode .exercise-number{font-size:15px}
+    body.simple-mode .level-pill{font-size:15px;padding:7px 12px}
+    body.simple-mode .muscle-line{font-size:18px}
+    body.simple-mode .tag{font-size:15px;padding:6px 11px}
+    body.simple-mode .watch-btn{min-height:66px;font-size:20px}
+    body.simple-mode .favorite-btn{width:64px;height:64px;font-size:27px}
+    body.simple-mode .card-details summary{font-size:19px;padding:11px 0}
+    body.simple-mode .detail-copy{font-size:19px;line-height:1.6}
+    body.simple-mode .care-box{font-size:18px;padding:13px}
+    body.simple-mode .speech-btn{font-size:18px;min-height:54px;padding:11px 14px}
+    body.simple-mode .results-line{font-size:18px}
+    body.simple-mode .panel-grid{grid-template-columns:1fr;max-width:900px}
+    body.simple-mode .info-panel{padding:25px;border:2px solid #cbd6cb}
+    body.simple-mode .info-panel h3{font-size:25px}
+    body.simple-mode .info-panel p{font-size:19px}
+    body.simple-mode .info-panel button{min-height:58px;font-size:18px}
+    body.simple-mode .modality-list{grid-template-columns:1fr 1fr}
+    body.simple-mode .modality{font-size:18px;padding:22px}
+    body.simple-mode .mobile-menu{display:none}
+    body.simple-mode .hero-visual{min-height:220px}
+
+    @media(max-width:1100px){
+      .category-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+      .exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .filters{grid-template-columns:1fr 1fr}
+      .panel-grid{grid-template-columns:1fr 1fr}
+      .hero-inner{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:720px){
+      .header-inner{padding:10px 15px;min-height:70px;gap:10px}
+      .brand-symbol{width:38px;height:38px}
+      .brand-text strong{font-size:17px}
+      .brand-text small{font-size:8px}
+      .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0b392c;padding:12px 15px 16px;box-shadow:0 9px 16px #0002;grid-template-columns:1fr 1fr}
+      .nav.open{display:grid}
+      .nav button{width:100%;text-align:left}
+      .mobile-menu{display:inline-flex;align-items:center;justify-content:center;border:1px solid #7c9a87;background:transparent;color:#fff;border-radius:10px;width:44px;height:44px;font-size:22px}
+      .header-tools{display:flex;gap:8px;align-items:center}
+      .mode-toggle{font-size:12px;padding:8px 10px;min-height:42px}
+      .hero-inner{display:flex;flex-direction:column}
+      .hero-copy{padding:27px 20px 22px}
+      .hero h1{font-size:38px}
+      .hero p{font-size:17px}
+      .hero-visual{min-height:160px;background-position:center 43%}
+      .hero-visual:before{background:linear-gradient(180deg,var(--sand-2),transparent 25%)}
+      .main-wrap{padding:18px 14px 45px}
+      .section-heading{align-items:start;flex-direction:column}
+      .category-row{display:flex;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory}
+      .category-btn{min-width:112px;scroll-snap-align:start}
+      .filters{grid-template-columns:1fr;padding:12px}
+      .results-line{align-items:flex-start;flex-direction:column}
+      .exercise-grid{grid-template-columns:1fr;gap:14px}
+      .exercise-card{display:grid;grid-template-columns:132px minmax(0,1fr);grid-template-rows:auto auto;align-items:stretch}
+      .thumb-wrap{grid-row:1/3;aspect-ratio:auto;min-height:100%;height:100%;}
+      .card-body{padding:12px}
+      .exercise-card h3{font-size:19px}
+      .muscle-line{font-size:12px;margin-bottom:7px}
+      .tag-row{display:none}
+      .card-actions{margin-top:8px}
+      .watch-btn{font-size:13px;min-height:42px;padding:8px}
+      .favorite-btn{width:40px;height:42px}
+      .card-details{grid-column:1/-1;margin:0 12px 12px;padding-top:10px}
+      .exercise-card > .inline-player.video-expanded{grid-column:1;grid-row:1/3;aspect-ratio:auto;height:100%;min-height:130px}
+      .panel-grid{grid-template-columns:1fr}
+      .modality-list{grid-template-columns:1fr 1fr}
+      .about-hero{padding:23px}
+      .about-hero h2{font-size:25px}
+      body.simple-mode .header-inner{padding:10px 13px}
+      body.simple-mode .hero-inner{display:flex;flex-direction:column}
+      body.simple-mode .hero-copy{padding:25px 18px}
+      body.simple-mode .hero h1{font-size:38px}
+      body.simple-mode .hero p{font-size:21px}
+      body.simple-mode .hero-visual{min-height:145px}
+      body.simple-mode .category-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
+      body.simple-mode .category-btn{min-width:0;min-height:84px}
+      body.simple-mode .filters{grid-template-columns:1fr}
+      body.simple-mode .exercise-grid{grid-template-columns:1fr}
+      body.simple-mode .exercise-card{display:flex}
+      body.simple-mode .thumb-wrap{aspect-ratio:16/9;min-height:0}
+      body.simple-mode .card-body{padding:20px}
+      body.simple-mode .tag-row{display:flex}
+      body.simple-mode .exercise-card h3{font-size:27px}
+      body.simple-mode .card-details{margin:12px 20px 18px}
+      body.simple-mode .exercise-card > .inline-player.video-expanded{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9;height:auto;min-height:0}
+      body.simple-mode .modality-list{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:390px){.exercise-card{grid-template-columns:112px minmax(0,1fr)}.exercise-card h3{font-size:17px}.watch-btn{font-size:12px}body.simple-mode .exercise-card{display:flex}body.simple-mode .exercise-card h3{font-size:25px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+  <section id="welcomeScreen" class="welcome-screen" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="brand-mark" aria-hidden="true">R</div>
+      <div class="welcome-brand">RENOVARE</div>
+      <h1 id="welcomeTitle">Bem-vindo à sua biblioteca de exercícios</h1>
+      <p class="lead">Queremos que você encontre os movimentos com conforto. Escolha como prefere visualizar o site.</p>
+      <p class="choice-question">Você tem dificuldade para identificar informações visuais ou prefere uma tela mais simples?</p>
+      <div class="choice-grid">
+        <button class="choice-btn" type="button" onclick="enterSite('simple')">
+          <span class="choice-icon" aria-hidden="true">◉</span>
+          <span>Sim, prefiro uma tela mais simples</span>
+          <small style="font-weight:500;opacity:.9">Letras maiores e menos informações por vez</small>
+        </button>
+        <button class="choice-btn secondary" type="button" onclick="enterSite('normal')">
+          <span class="choice-icon" aria-hidden="true">▦</span>
+          <span>Não, quero o layout completo</span>
+          <small style="font-weight:500;opacity:.85">Mais categorias e cartões na tela</small>
+        </button>
+      </div>
+      <p class="welcome-note">Você poderá mudar essa escolha a qualquer momento, dentro do site.</p>
+      <div class="privacy-note"><span aria-hidden="true">🔒</span><span>Esta escolha fica salva apenas neste dispositivo. Não pedimos dados pessoais.</span></div>
+    </div>
+  </section>
+
+  <div id="siteApp" class="hidden">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="RENOVARE, início" onclick="showView('exercises');return false">
+          <span class="brand-symbol" aria-hidden="true">R</span>
+          <span class="brand-text"><strong>RENOVARE</strong><small>MOVIMENTO • SAÚDE • PERFORMANCE</small></span>
+        </a>
+        <div class="header-tools">
+          <button class="mobile-menu" type="button" aria-label="Abrir menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+          <button id="modeToggle" class="mode-toggle" type="button" onclick="toggleMode()">Visual simplificado</button>
+        </div>
+        <nav id="mainNav" class="nav" aria-label="Navegação principal">
+          <button type="button" data-view="exercises" aria-current="page" onclick="showView('exercises')">▶ Exercícios</button>
+          <button type="button" data-view="programs" onclick="showView('programs')">▦ Programas</button>
+          <button type="button" data-view="protocols" onclick="showView('protocols')">✓ Orientações</button>
+          <button type="button" data-view="favorites" onclick="showView('favorites')">♡ Favoritos</button>
+          <button type="button" data-view="about" onclick="showView('about')">ⓘ Sobre</button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">RENOVARE • MOVIMENTO COM PROPÓSITO</span>
+          <h1>Biblioteca de Exercícios</h1>
+          <p>Demonstrações em vídeo, orientações e ideias para apoiar sua evolução, respeitando seu ritmo.</p>
+          <div class="hero-cta">
+            <button class="primary-btn" type="button" onclick="showView('exercises');document.getElementById('searchInput').focus()">Encontrar exercício <span aria-hidden="true">→</span></button>
+            <button class="outline-btn" type="button" onclick="showView('protocols')">Como usar a biblioteca</button>
+          </div>
+        </div>
+        <div class="hero-visual" role="img" aria-label="Mulher madura realizando exercício com faixa elástica verde"></div>
+      </div>
+    </section>
+
+    <main id="main-content" class="main-wrap" tabindex="-1">
+      <section id="view-exercises" class="content-view">
+        <div class="section-heading">
+          <div><h2>Encontre seu próximo movimento</h2><p>Escolha uma região do corpo ou pesquise pelo nome do exercício.</p></div>
+          <span class="program-label">Biblioteca Mini Band</span>
+        </div>
+        <div class="category-row" id="categoryRow" aria-label="Filtrar por região do corpo">
+          <button class="category-btn active" type="button" data-category="" onclick="setCategory('')"><span class="cat-icon">▦</span>Todos</button>
+          <button class="category-btn" type="button" data-category="Glúteos e quadril" onclick="setCategory('Glúteos e quadril')"><span class="cat-icon">◒</span>Glúteos</button>
+          <button class="category-btn" type="button" data-category="Pernas" onclick="setCategory('Pernas')"><span class="cat-icon">♧</span>Pernas</button>
+          <button class="category-btn" type="button" data-category="Core e abdômen" onclick="setCategory('Core e abdômen')"><span class="cat-icon">◉</span>Core</button>
+          <button class="category-btn" type="button" data-category="Membros superiores" onclick="setCategory('Membros superiores')"><span class="cat-icon">♧</span>Braços e ombros</button>
+          <button class="category-btn" type="button" data-category="Mobilidade e estabilidade" onclick="setCategory('Mobilidade e estabilidade')"><span class="cat-icon">✣</span>Mobilidade</button>
+          <button class="category-btn" type="button" data-category="Funcional" onclick="setCategory('Funcional')"><span class="cat-icon">◎</span>Funcional</button>
+        </div>
+        <div class="filters">
+          <div class="field"><label for="searchInput">Buscar exercício</label><input id="searchInput" type="search" placeholder="Ex.: ponte, agachamento, abdução..." autocomplete="off"></div>
+          <div class="field"><label for="levelFilter">Nível</label><select id="levelFilter"><option value="">Todos os níveis</option><option>Iniciante</option><option>Intermediário</option><option>Avançado</option></select></div>
+          <div class="field"><label for="categoryFilter">Região do corpo</label><select id="categoryFilter"><option value="">Todas as regiões</option><option>Glúteos e quadril</option><option>Pernas</option><option>Core e abdômen</option><option>Membros superiores</option><option>Mobilidade e estabilidade</option><option>Funcional</option></select></div>
+          <button type="button" class="clear-btn" onclick="clearFilters()">Limpar filtros</button>
+        </div>
+        <div class="results-line"><span id="resultsCount" aria-live="polite"><strong>51 exercícios</strong> na biblioteca</span><span>Toque em “Assistir vídeo” para ver a demonstração.</span></div>
+        <div id="exerciseGrid" class="exercise-grid"></div>
+      </section>
+
+      <section id="view-programs" class="content-view hidden">
+        <div class="section-heading"><div><h2>Programas para explorar</h2><p>Seleções de exercícios para facilitar a busca. A escolha final deve considerar a orientação do profissional.</p></div></div>
+        <div class="panel-grid">
+          <article class="info-panel"><span class="panel-icon">🌱</span><span class="program-label">Começando</span><h3>Primeiros passos com Mini Band</h3><p>Uma seleção de movimentos classificados como iniciantes para conhecer a biblioteca.</p><button onclick="openProgram('Iniciante')">Ver exercícios iniciais</button></article>
+          <article class="info-panel"><span class="panel-icon">💪</span><span class="program-label">Fortalecimento</span><h3>Glúteos e pernas</h3><p>Encontre movimentos que trabalham quadril, glúteos e membros inferiores.</p><button onclick="openProgram('Glúteos e quadril')">Explorar região</button></article>
+          <article class="info-panel"><span class="panel-icon">⚖️</span><span class="program-label">Estabilidade</span><h3>Core e controle corporal</h3><p>Movimentos para explorar estabilidade e controle do tronco, conforme sua capacidade.</p><button onclick="openProgram('Core e abdômen')">Explorar exercícios</button></article>
+        </div>
+        <div class="care-box"><strong>Importante:</strong> estas coleções organizam o conteúdo da biblioteca. Elas não são prescrição de treino, avaliação funcional ou programa individual de reabilitação.</div>
+      </section>
+
+      <section id="view-protocols" class="content-view hidden">
+        <div class="section-heading"><div><h2>Orientações para usar a biblioteca</h2><p>Alguns cuidados simples ajudam a tornar a consulta mais segura e clara.</p></div></div>
+        <div class="panel-grid">
+          <article class="info-panel"><span class="panel-icon">▶️</span><h3>1. Assista primeiro</h3><p>Veja o vídeo completo antes de tentar o movimento. Confira se a demonstração corresponde ao exercício e ao equipamento descrito.</p></article>
+          <article class="info-panel"><span class="panel-icon">🧭</span><h3>2. Respeite seu nível</h3><p>Comece por movimentos compatíveis com sua experiência e capacidade. Peça ao professor uma adaptação quando necessário.</p></article>
+          <article class="info-panel"><span class="panel-icon">🛑</span><h3>3. Não force a execução</h3><p>Interrompa se sentir dor, tontura ou mal-estar. Não tente compensar falta de controle aumentando a velocidade ou a resistência.</p></article>
+        </div>
+        <div class="about-hero"><h2>Material de apoio, com orientação profissional</h2><p>Os vídeos e as sugestões de séries e repetições servem como referência geral. O professor da RENOVARE deve ajustar exercícios, amplitude, resistência e volume conforme cada aluno.</p></div>
+      </section>
+
+      <section id="view-favorites" class="content-view hidden">
+        <div class="section-heading"><div><h2>Meus exercícios favoritos</h2><p>Salve os exercícios que deseja encontrar mais rapidamente neste dispositivo.</p></div></div>
+        <div id="favoritesGrid" class="exercise-grid"></div>
+      </section>
+
+      <section id="view-about" class="content-view hidden">
+        <div class="about-hero"><span class="eyebrow" style="color:#d8e7a9">MOVIMENTO • SAÚDE • PERFORMANCE</span><h2>RENOVARE</h2><p>Um espaço de movimento, cuidado e evolução. Esta biblioteca digital apoia a consulta de exercícios e complementa o acompanhamento realizado nas aulas e sessões.</p></div>
+        <div class="section-heading"><div><h2>Modalidades do Studio</h2><p>Conheça as áreas de trabalho da RENOVARE.</p></div></div>
+        <div class="modality-list">
+          <div class="modality"><span>🧘</span>Pilates</div>
+          <div class="modality"><span>🏃</span>Treinamento funcional</div>
+          <div class="modality"><span>🏋️</span>Treinamento personalizado</div>
+          <div class="modality"><span>💃</span>Dança do ventre</div>
+        </div>
+        <div class="info-panel" style="margin-top:18px"><h3>RENOVARE X</h3><p>Desafios e experiências de evolução fazem parte da proposta da RENOVARE. Acompanhe os comunicados do Studio para conhecer as próximas atividades.</p></div>
+      </section>
+    </main>
+
+    <footer class="footer"><strong>RENOVARE</strong><p>Biblioteca digital de exercícios • As demonstrações em vídeo pertencem aos seus respectivos canais e criadores no YouTube. Links externos podem mudar ou ficar indisponíveis.</p><p>Este site é um material de apoio e não substitui avaliação, orientação ou acompanhamento profissional.</p></footer>
+  </div>
+
 <script>
-const exercises=[{"id": 1, "name": "Abdução sentada", "level": "Iniciante", "category": "Glúteos e quadril", "muscle": "Glúteo médio", "howto": "Sentado, coloque a faixa acima dos joelhos. Afaste os joelhos sem inclinar o tronco e retorne devagar.", "sets": "2–3 séries de 12–15", "caution": "Mantenha os pés apoiados e evite impulsos.", "regression": "", "demo": {"kind": "video", "id": "wmZkjhXn3Dk", "start": 0, "title": "Seated Hip Abduction", "source": "Vergali — vídeo específico de abdução sentada com faixa"}}, {"id": 2, "name": "Ponte de glúteos", "level": "Iniciante", "category": "Glúteos e quadril", "muscle": "Glúteo máximo e core", "howto": "Deitado, joelhos flexionados e faixa acima dos joelhos. Eleve o quadril contraindo os glúteos; desça com controle.", "sets": "2–3 séries de 10–15", "caution": "Evite arquear a lombar no topo.", "regression": "", "demo": {"kind": "video", "id": "DOPYVuQ_Sa0", "start": 151, "title": "Glute Bridge — Mini Band", "source": "ValeoFM — capítulo de ponte de glúteos"}}, {"id": 3, "name": "Clamshell", "level": "Iniciante", "category": "Glúteos e quadril", "muscle": "Rotadores externos do quadril", "howto": "Deitado de lado, joelhos flexionados e pés juntos. Abra o joelho superior sem girar a pelve.", "sets": "2–3 séries de 12 por lado", "caution": "Mantenha o quadril empilhado.", "regression": "", "demo": {"kind": "video", "id": "gB1FLJkAJOY", "start": 0, "title": "Side-Lying Clamshell", "source": "Vergali — clamshell deitado com faixa"}}, {"id": 4, "name": "Abdução em pé", "level": "Iniciante", "category": "Glúteos e quadril", "muscle": "Glúteo médio", "howto": "Com apoio estável, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e retorne.", "sets": "2 séries de 10–12 por lado", "caution": "Não incline o tronco.", "regression": "", "demo": {"kind": "video", "id": "Hdp9z8ULg8M", "start": 0, "title": "Mini Band Standing Hip Abduction", "source": "QuickCoach — abdução em pé com mini band"}}, {"id": 5, "name": "Extensão de joelho sentada", "level": "Iniciante", "category": "Pernas", "muscle": "Quadríceps", "howto": "Sentado em cadeira firme, posicione a faixa de forma segura conforme o ponto de ancoragem. Estenda o joelho e retorne lentamente.", "sets": "2 séries de 10–12 por lado", "caution": "Use resistência leve e não force a articulação.", "regression": "", "demo": {"kind": "video", "id": "CtFr_U5D4NQ", "start": 0, "title": "Seated Knee Extensions", "source": "UPEI — extensão de joelho sentada com resistência"}}, {"id": 6, "name": "Elevação de panturrilha", "level": "Iniciante", "category": "Pernas", "muscle": "Panturrilhas", "howto": "Em pé, pés paralelos. Eleve os calcanhares, pause e desça lentamente. A faixa pode ficar acima dos joelhos para estimular alinhamento.", "sets": "2–3 séries de 12–15", "caution": "Use apoio se necessário.", "regression": "", "demo": {"kind": "video", "id": "K_jsGgztcGU", "start": 0, "title": "Standing Calf Raise — The Proper Lift", "source": "BPI Sports — demonstração do movimento de panturrilha sem mini band"}}, {"id": 7, "name": "Rotação externa de ombros", "level": "Iniciante", "category": "Membros superiores", "muscle": "Manguito rotador", "howto": "Cotovelos junto ao tronco, faixa nas mãos. Afaste as mãos girando os ombros para fora e retorne.", "sets": "2 séries de 12–15", "caution": "Não afaste os cotovelos do corpo.", "regression": "", "demo": {"kind": "video", "id": "DSo2YDocJVA", "start": 0, "title": "Mini band external shoulder rotation", "source": "Ashley Borden Fitness — rotação externa com mini band"}}, {"id": 8, "name": "Pull apart", "level": "Iniciante", "category": "Membros superiores", "muscle": "Deltoides posteriores e parte superior das costas", "howto": "Segure a faixa à frente na altura do peito. Afaste as mãos até aproximar as escápulas e retorne.", "sets": "2 séries de 12–15", "caution": "Mantenha ombros longe das orelhas.", "regression": "", "demo": {"kind": "video", "id": "ZlDTAiLvjxg", "start": 112, "title": "Arms Pull Apart — Mini Band", "source": "ValeoFM — capítulo de pull apart"}}, {"id": 9, "name": "Caminhada lateral", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteo médio", "howto": "Faixa acima dos joelhos ou nos tornozelos. Flexione levemente quadris e joelhos e dê passos laterais controlados.", "sets": "2–3 séries de 8–12 passos por lado", "caution": "Não arraste os pés nem deixe os joelhos colapsarem.", "regression": "", "demo": {"kind": "video", "id": "qfyhp1iq-FM", "start": 0, "title": "Mini Band Lateral Walk", "source": "QuickCoach — caminhada lateral"}}, {"id": 10, "name": "Monster walk", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteos e estabilizadores do quadril", "howto": "Faixa nos tornozelos ou acima dos joelhos. Em semiagachamento, caminhe à frente e para trás mantendo tensão.", "sets": "2–3 séries de 8–10 passos", "caution": "Mantenha base estável.", "regression": "", "demo": {"kind": "video", "id": "7Pc-pO6Ddro", "start": 0, "title": "Monster Walk", "source": "Vergali — monster walk com faixa"}}, {"id": 11, "name": "Agachamento com mini band", "level": "Intermediário", "category": "Pernas", "muscle": "Quadríceps e glúteos", "howto": "Faixa acima dos joelhos. Afaste levemente os joelhos, sente o quadril para trás e agache; suba controlando.", "sets": "3 séries de 10–12", "caution": "Joelhos acompanham a direção dos pés.", "regression": "", "demo": {"kind": "video", "id": "2zAiiyHQkKM", "start": 0, "title": "NT Loop Mini Band Squat", "source": "NT Loop — agachamento com mini band"}}, {"id": 12, "name": "Agachamento com pulsação", "level": "Intermediário", "category": "Pernas", "muscle": "Quadríceps e glúteos", "howto": "Desça até amplitude confortável e faça pequenas flexões sem perder alinhamento; retorne à posição inicial.", "sets": "2 séries de 10–12 pulsos", "caution": "Não relaxe a tensão da faixa.", "regression": "", "demo": {"kind": "video", "id": "2qw3mNxZbeI", "start": 0, "title": "Banded Squats", "source": "UW-Green Bay UREC — agachamento com mini band e pulsação"}}, {"id": 13, "name": "Coice em quatro apoios", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteo máximo", "howto": "Em quatro apoios, faixa acima dos joelhos. Leve um pé para trás e para cima mantendo joelho flexionado; retorne.", "sets": "2–3 séries de 10–12 por lado", "caution": "Evite rodar a pelve ou arquear a lombar.", "regression": "", "demo": {"kind": "video", "id": "bl0VZ9bn2L4", "start": 0, "title": "Donkey Kick", "source": "Vergali — donkey kick com faixa"}}, {"id": 14, "name": "Fire hydrant", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteo médio", "howto": "Em quatro apoios, eleve um joelho lateralmente sem deslocar o tronco e retorne com controle.", "sets": "2–3 séries de 10–12 por lado", "caution": "Mantenha a coluna neutra.", "regression": "", "demo": {"kind": "video", "id": "UgexEwPBCEM", "start": 0, "title": "NT Loop Mini Band Fire Hydrant", "source": "NT Loop — fire hydrant com mini band"}}, {"id": 15, "name": "Afundo reverso", "level": "Intermediário", "category": "Pernas", "muscle": "Quadríceps e glúteos", "howto": "Faixa acima dos joelhos. Dê um passo para trás, flexione os dois joelhos e retorne empurrando o chão.", "sets": "2–3 séries de 8–10 por lado", "caution": "Use apoio se precisar de equilíbrio.", "regression": "", "demo": {"kind": "video", "id": "WTFSEhwRuQk", "start": 0, "title": "Mini Band Reverse Lunge", "source": "QuickCoach — afundo reverso com mini band"}}, {"id": 16, "name": "Dead bug com resistência", "level": "Intermediário", "category": "Core e abdômen", "muscle": "Core profundo", "howto": "Deitado, mantenha a lombar estável. Estenda braço e perna opostos contra a resistência sem perder o controle do tronco.", "sets": "2 séries de 8–10 por lado", "caution": "Reduza a amplitude se a lombar arquear.", "regression": "", "demo": {"kind": "video", "id": "J7axDsvrmSo", "start": 0, "title": "Mini Band Resisted Dead Bug", "source": "QuickCoach — dead bug com mini band"}}, {"id": 17, "name": "Prancha com abertura de pernas", "level": "Intermediário", "category": "Core e abdômen", "muscle": "Core e glúteos", "howto": "Em prancha alta ou antebraços, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e alterne.", "sets": "2 séries de 8–10 por lado", "caution": "Evite balançar a pelve.", "regression": "", "demo": {"kind": "video", "id": "GJwjCKu-weI", "start": 745, "title": "Unilateral Plank Open and Close — Mini Band", "source": "Yangfit Brasil — capítulo 12:25; variação unilateral de abertura em prancha"}}, {"id": 18, "name": "Rosca bíceps", "level": "Intermediário", "category": "Membros superiores", "muscle": "Bíceps", "howto": "Com a faixa presa sob os pés ou segura nas mãos, flexione os cotovelos e retorne lentamente.", "sets": "2–3 séries de 10–15", "caution": "Mantenha cotovelos próximos ao tronco.", "regression": "", "demo": {"kind": "video", "id": "ZlDTAiLvjxg", "start": 307, "title": "Bicep Curls — Mini Band", "source": "ValeoFM — capítulo de rosca bíceps"}}, {"id": 19, "name": "Extensão de tríceps", "level": "Intermediário", "category": "Membros superiores", "muscle": "Tríceps", "howto": "Segure a faixa com tensão segura e estenda os cotovelos contra a resistência; retorne devagar.", "sets": "2 séries de 10–12", "caution": "Evite compensar com a lombar.", "regression": "", "demo": {"kind": "video", "id": "WE5COXQMWu4", "start": 127, "title": "Tricep Extension — Mini Band", "source": "ValeoFM — capítulo de extensão de tríceps"}}, {"id": 20, "name": "Desenvolvimento de ombros", "level": "Intermediário", "category": "Membros superiores", "muscle": "Deltoides", "howto": "Com faixa sob os pés e mãos segurando as pontas, empurre as mãos para cima e retorne.", "sets": "2 séries de 10–12", "caution": "Use resistência leve e amplitude sem dor.", "regression": "", "demo": {"kind": "video", "id": "_9fRbc_edcA", "start": 0, "title": "Mini Band Overhead Press", "source": "Unbroken Fitness Solutions — desenvolvimento com mini band"}}, {"id": 21, "name": "Ponte unilateral", "level": "Avançado", "category": "Glúteos e quadril", "muscle": "Glúteos e estabilizadores do core", "howto": "Deitado, uma perna apoiada e outra elevada. Eleve o quadril sem deixar a pelve girar; desça controlando.", "sets": "2–3 séries de 8–10 por lado", "caution": "Comece sem faixa se necessário.", "regression": "", "demo": {"kind": "video", "id": "FHSqpmjAlxE", "start": 0, "title": "NT Loop Mini Band Single-leg Hip Bridge", "source": "NT Loop — ponte unilateral"}}, {"id": 22, "name": "Agachamento unilateral assistido", "level": "Avançado", "category": "Pernas", "muscle": "Quadríceps e glúteos", "howto": "Com apoio firme, realize agachamento em uma perna até amplitude controlada. A faixa acima dos joelhos pode dar feedback de alinhamento.", "sets": "2 séries de 6–8 por lado", "caution": "Priorize estabilidade; não force profundidade.", "regression": "Use apoio firme e amplitude pequena; não faça sem avaliação de equilíbrio.", "demo": {"kind": "video", "id": "QC2WFQMVsnc", "start": 38, "title": "Single Leg Box Squat — Mini Band", "source": "ValeoFM — capítulo de agachamento unilateral para caixa"}}, {"id": 23, "name": "Afundo cruzado", "level": "Avançado", "category": "Pernas", "muscle": "Glúteos e quadríceps", "howto": "Leve uma perna diagonalmente para trás, flexione os joelhos e retorne. Mantenha a pelve estável.", "sets": "2–3 séries de 8 por lado", "caution": "Use amplitude confortável.", "regression": "", "demo": {"kind": "video", "id": "7SB_MFDEvt4", "start": 0, "title": "Curtsy Lunges: Exercise Demonstration", "source": "Dr. Jacob Goodin — demonstração específica do afundo cruzado; sem mini band no vídeo"}}, {"id": 24, "name": "Agachamento com salto", "level": "Avançado", "category": "Funcional", "muscle": "Quadríceps, glúteos e panturrilhas", "howto": "Com faixa acima dos joelhos, faça agachamento e salte baixo; aterrisse suavemente e estabilize.", "sets": "2 séries de 6–8", "caution": "Somente para alunos aptos a saltar e aterrissar com controle.", "regression": "Versão sem salto: agache e suba elevando os calcanhares, se isso for confortável.", "demo": {"kind": "video", "id": "GBWUSPetLmw", "start": 0, "title": "Mini Band Squat Jump Demo", "source": "bStrong Personal Training — salto com mini band"}}, {"id": 25, "name": "Prancha com abertura dinâmica", "level": "Avançado", "category": "Core e abdômen", "muscle": "Core e glúteos", "howto": "Em prancha alta, afaste alternadamente os pés contra a faixa sem girar o quadril.", "sets": "2 séries de 8–10 por lado", "caution": "Regresse apoiando os joelhos.", "regression": "Para facilitar, faça em pé segurando uma cadeira ou retire a faixa.", "demo": {"kind": "video", "id": "b5xv8kpfHG4", "start": 1775, "title": "Mini Band High Plank Jacks", "source": "Jason Houston — capítulo 29:35; abertura dinâmica dos pés em prancha"}}, {"id": 26, "name": "Bear crawl com mini band", "level": "Avançado", "category": "Funcional", "muscle": "Core, ombros e quadril", "howto": "Em quatro apoios com joelhos suspensos, avance mão e pé opostos em passos curtos mantendo o tronco estável.", "sets": "2 séries de 6–8 passos", "caution": "Comece sem faixa e em percurso curto.", "regression": "Para facilitar, mantenha os joelhos no chão e retire a faixa.", "demo": {"kind": "video", "id": "L29zQioXcgU", "start": 0, "title": "Banded Bear Crawl", "source": "TrainingPeaks — demonstração de bear crawl com faixa acima dos joelhos"}}, {"id": 27, "name": "Stiff unilateral", "level": "Avançado", "category": "Pernas", "muscle": "Posterior de coxa e glúteos", "howto": "Em uma perna, incline o tronco à frente enquanto a outra perna vai para trás. Retorne contraindo o glúteo.", "sets": "2 séries de 8 por lado", "caution": "Use apoio e faixa apenas se a montagem for segura.", "regression": "Faça com uma mão apoiada em cadeira firme e sem faixa no início.", "demo": {"kind": "video", "id": "Up85XvN5mJA", "start": 0, "title": "Resistance Band 1 Leg RDL", "source": "Running with Bacon — stiff unilateral com faixa de resistência; não é mini loop"}}, {"id": 28, "name": "Afundo lateral", "level": "Avançado", "category": "Pernas", "muscle": "Adutores e glúteos", "howto": "Dê um passo amplo para o lado, flexione o joelho dessa perna e mantenha a outra estendida; retorne.", "sets": "2–3 séries de 8 por lado", "caution": "Mantenha o pé apoiado e o joelho alinhado.", "regression": "", "demo": {"kind": "video", "id": "DOPYVuQ_Sa0", "start": 192, "title": "Side Lunge — Mini Band", "source": "ValeoFM — capítulo de afundo lateral"}}, {"id": 29, "name": "Abdução de quadril deitado", "level": "Iniciante", "category": "Glúteos e quadril", "muscle": "Glúteo médio", "howto": "Deitado de lado, faixa acima dos joelhos ou tornozelos. Eleve a perna superior sem girar o pé para cima.", "sets": "2 séries de 12 por lado", "caution": "Evite inclinar a pelve para trás.", "regression": "", "demo": {"kind": "video", "id": "2QHeHxLsrZs", "start": 0, "title": "Side-Lying Hip Abduction", "source": "Vergali — abdução de quadril deitado com faixa"}}, {"id": 30, "name": "Extensão de quadril em pé", "level": "Iniciante", "category": "Glúteos e quadril", "muscle": "Glúteo máximo", "howto": "Com apoio, faixa nos tornozelos. Leve uma perna para trás sem arquear a lombar e retorne.", "sets": "2 séries de 10–12 por lado", "caution": "Movimento curto e controlado.", "regression": "", "demo": {"kind": "video", "id": "DOPYVuQ_Sa0", "start": 126, "title": "Standing Kickback — Mini Band", "source": "ValeoFM — capítulo de extensão de quadril em pé"}}, {"id": 31, "name": "Marcha com mini band", "level": "Iniciante", "category": "Mobilidade e estabilidade", "muscle": "Flexores do quadril e core", "howto": "Faixa acima dos joelhos. Eleve alternadamente os joelhos mantendo tronco ereto e tensão leve.", "sets": "2 séries de 30–40 segundos", "caution": "Use apoio próximo se necessário.", "regression": "", "demo": {"kind": "video", "id": "QC2WFQMVsnc", "start": 10, "title": "Marching — Mini Band", "source": "ValeoFM — capítulo de marcha com mini band"}}, {"id": 32, "name": "Passo diagonal", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteos e estabilizadores", "howto": "Com faixa nos tornozelos, dê passos diagonais à frente e retorne mantendo joelhos alinhados.", "sets": "2 séries de 8 passos por direção", "caution": "Evite cruzar os pés.", "regression": "", "demo": {"kind": "video", "id": "QC2WFQMVsnc", "start": 53, "title": "Linear Diagonal Walking — Mini Band", "source": "ValeoFM — caminhada diagonal linear"}}, {"id": 33, "name": "Ponte com abdução", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteo máximo e médio", "howto": "Na ponte, mantenha quadril elevado e abra os joelhos contra a faixa; feche sem perder a posição.", "sets": "2–3 séries de 10–12", "caution": "Não deixe o quadril cair.", "regression": "", "demo": {"kind": "video", "id": "yh3PvMb2ohs", "start": 0, "title": "Glute Bridge with Abduction", "source": "Vergali — ponte de glúteos com abdução"}}, {"id": 34, "name": "Ponte com marcha", "level": "Intermediário", "category": "Core e abdômen", "muscle": "Glúteos e core", "howto": "Mantenha a ponte elevada e retire um pé do chão por vez, alternando sem inclinar a pelve.", "sets": "2 séries de 8 por lado", "caution": "Regresse para ponte bilateral.", "regression": "", "demo": {"kind": "video", "id": "EkOpRYgC7MI", "start": 0, "title": "NT Loop Mini Band Hip Lift March", "source": "NT Loop — elevação de quadril com marcha"}}, {"id": 35, "name": "Agachamento isométrico", "level": "Intermediário", "category": "Pernas", "muscle": "Quadríceps e glúteos", "howto": "Desça até uma posição confortável e sustente, mantendo pressão suave dos joelhos contra a faixa.", "sets": "2–3 séries de 20–30 segundos", "caution": "Respire continuamente.", "regression": "", "demo": {"kind": "video", "id": "B1-hZqV0ZZg", "start": 1003, "title": "Isometric Chair with Abduction — Mini Band", "source": "Yangfit Brasil — capítulo 16:43; isometria na cadeira com abdução"}}, {"id": 36, "name": "Abdução em quatro apoios com extensão", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteos", "howto": "Em quatro apoios, abra o joelho e estenda parcialmente a perna; retorne com controle.", "sets": "2 séries de 8–10 por lado", "caution": "Evite rotação do tronco.", "regression": "", "demo": {"kind": "video", "id": "_qnEX4kPvsw", "start": 0, "title": "NT Loop Mini Band Quadruped Straight Leg Hip Abduction", "source": "NT Loop — abdução de quadril em quatro apoios com perna estendida"}}, {"id": 37, "name": "Prancha lateral com abdução", "level": "Avançado", "category": "Core e abdômen", "muscle": "Oblíquos e glúteo médio", "howto": "Em prancha lateral adaptada ou completa, eleve a perna superior contra a faixa e retorne.", "sets": "2 séries de 6–8 por lado", "caution": "Faça a versão com joelho apoiado se necessário.", "regression": "Comece com joelho de baixo apoiado; use apoio e supervisão.", "demo": {"kind": "video", "id": "c1YG7R5SrkM", "start": 0, "title": "How to Side Plank with Hip Abduction: Mini Band Glute Abs Exercise", "source": "Nick Tumminello — prancha lateral com abdução"}}, {"id": 38, "name": "Mountain climber com faixa", "level": "Avançado", "category": "Funcional", "muscle": "Core e flexores do quadril", "howto": "Em prancha alta, alterne joelhos em direção ao peito mantendo a faixa nos pés ou tornozelos e o tronco firme.", "sets": "2 séries de 20–30 segundos", "caution": "Não deixe a lombar afundar.", "regression": "Alternativa mais simples: em pé, eleve os joelhos alternadamente com apoio próximo.", "demo": {"kind": "video", "id": "DOPYVuQ_Sa0", "start": 228, "title": "Mountain Climbers — Mini Band", "source": "ValeoFM — capítulo de mountain climber"}}, {"id": 39, "name": "Flexão de braço com faixa", "level": "Avançado", "category": "Membros superiores", "muscle": "Peitoral, tríceps e core", "howto": "A faixa pode ser posicionada nas costas e segura sob as mãos, somente se estável. Faça flexão controlada.", "sets": "2 séries de 6–10", "caution": "Use versão com joelhos apoiados e confira a faixa.", "regression": "Alternativa mais simples: flexão na parede, sem faixa.", "demo": {"kind": "video", "id": "nRWlyfYfRjg", "start": 0, "title": "Mini Band Activated Push Ups", "source": "BarBend — demonstração específica de flexão com mini band nos punhos"}}, {"id": 40, "name": "Remada sentada com faixa", "level": "Iniciante", "category": "Membros superiores", "muscle": "Costas e bíceps", "howto": "Sentado, passe a faixa pelos pés com pegada firme. Puxe cotovelos para trás e retorne lentamente.", "sets": "2–3 séries de 12", "caution": "Não arredonde a lombar; confira a fixação.", "regression": "", "demo": {"kind": "video", "id": "ZlDTAiLvjxg", "start": 254, "title": "Seated Low Row — Mini Band", "source": "ValeoFM — capítulo de remada baixa sentada"}}, {"id": 41, "name": "Remada alta aberta", "level": "Intermediário", "category": "Membros superiores", "muscle": "Deltoides posteriores e costas", "howto": "Segure a faixa à frente e puxe as mãos para trás e para fora, aproximando as escápulas.", "sets": "2 séries de 12", "caution": "Evite elevar os ombros.", "regression": "", "demo": {"kind": "video", "id": "Pq6lHKqaLSk", "start": 0, "title": "Resistance Band High Row", "source": "Tony Irwin — demonstração específica de remada alta; usa faixa longa ancorada, não mini band"}}, {"id": 42, "name": "Press de peito sentado", "level": "Intermediário", "category": "Membros superiores", "muscle": "Peitoral e tríceps", "howto": "Passe a faixa atrás das costas, segure as pontas e empurre as mãos à frente; retorne controlando.", "sets": "2 séries de 10–12", "caution": "Não use faixa danificada ou escorregadia.", "regression": "", "demo": {"kind": "video", "id": "BC5b_K1ZkLU", "start": 0, "title": "Seated Resistance Band Chest Press", "source": "CreekTV — demonstração específica do press de peito sentado; usa faixa longa, não mini band"}}, {"id": 43, "name": "Elevação lateral de braços", "level": "Intermediário", "category": "Membros superiores", "muscle": "Deltoides", "howto": "Com faixa sob os pés e mãos segurando as pontas, eleve os braços lateralmente até amplitude confortável.", "sets": "2 séries de 10", "caution": "Mantenha cotovelos levemente flexionados.", "regression": "", "demo": {"kind": "video", "id": "DPWciUzPOJM", "start": 33, "title": "Arm Bent Lateral Raise — Mini Band", "source": "ValeoFM — capítulo de elevação lateral com cotovelos flexionados"}}, {"id": 44, "name": "Rotação de tronco em pé", "level": "Intermediário", "category": "Core e abdômen", "muscle": "Oblíquos", "howto": "Segure a faixa com tensão leve e gire o tronco em amplitude controlada, mantendo quadris estáveis.", "sets": "2 séries de 10 por lado", "caution": "Não force a rotação lombar.", "regression": "", "demo": {"kind": "video", "id": "_fnFLJg4emM", "start": 0, "title": "Standing Trunk Rotation with Band", "source": "Next Level Physical Therapy — rotação de tronco em pé; usa faixa de resistência ancorada"}}, {"id": 45, "name": "Passada lateral em semiagachamento", "level": "Intermediário", "category": "Funcional", "muscle": "Glúteos e quadríceps", "howto": "Com faixa acima dos joelhos, mantenha semiagachamento e alterne passos laterais mantendo a tensão.", "sets": "2 séries de 8 passos por lado", "caution": "Tronco estável e passos curtos.", "regression": "", "demo": {"kind": "video", "id": "Sca9Rch17qg", "start": 0, "title": "Mini Band Lateral Squat Walk", "source": "Claire Donahoe — caminhada lateral em semiagachamento"}}, {"id": 46, "name": "Agachamento com elevação de joelho", "level": "Avançado", "category": "Funcional", "muscle": "Glúteos, quadríceps e core", "howto": "Faça um agachamento e, ao subir, eleve um joelho contra a resistência. Alterne os lados.", "sets": "2 séries de 8 por lado", "caution": "Controle o equilíbrio antes de acelerar.", "regression": "", "demo": {"kind": "video", "id": "b5xv8kpfHG4", "start": 1115, "title": "Mini band squat w/ alternating leg lift", "source": "Jason Houston — capítulo 18:35; agachamento alternando elevação da perna"}}, {"id": 47, "name": "Skater step com faixa", "level": "Avançado", "category": "Funcional", "muscle": "Glúteos e estabilizadores", "howto": "Faça deslocamentos laterais alternados com aterrissagem controlada, mantendo a faixa nos tornozelos.", "sets": "2 séries de 20 segundos", "caution": "Comece sem salto.", "regression": "Comece com passos laterais sem salto e com apoio próximo.", "demo": {"kind": "video", "id": "aaW67Wikjig", "start": 0, "title": "Mini Band Skater Jumps — No Foot Landing", "source": "QuickCoach — skater jump com mini band; versão com salto, avançada"}}, {"id": 48, "name": "Agachamento sumô com faixa", "level": "Intermediário", "category": "Pernas", "muscle": "Adutores e glúteos", "howto": "Pés afastados e pontas levemente abertas, faixa acima dos joelhos. Agache mantendo joelhos alinhados.", "sets": "3 séries de 10–12", "caution": "Não force a abertura dos pés.", "regression": "", "demo": {"kind": "video", "id": "HP5ZF0yCkJs", "start": 197, "title": "Resistance Band Sumo Squat", "source": "Total Body Training — capítulo 3:17; sumô com mini band"}}, {"id": 49, "name": "Abdução em pé com pausa", "level": "Intermediário", "category": "Glúteos e quadril", "muscle": "Glúteo médio", "howto": "Afaste a perna lateralmente contra a faixa, segure 2 segundos e retorne lentamente.", "sets": "2 séries de 10 por lado", "caution": "Evite inclinar o tronco.", "regression": "", "demo": {"kind": "video", "id": "Hdp9z8ULg8M", "start": 0, "title": "Mini Band Standing Hip Abduction", "source": "QuickCoach — abdução em pé; a pausa pode ser aplicada conforme orientação escrita"}}, {"id": 50, "name": "Agachamento lateral alternado", "level": "Avançado", "category": "Funcional", "muscle": "Quadríceps, adutores e glúteos", "howto": "Alterne agachamentos laterais de um lado para o outro, mantendo controle e resistência da faixa.", "sets": "2 séries de 8 por lado", "caution": "Reduza a amplitude se perder alinhamento.", "regression": "", "demo": {"kind": "video", "id": "QC2WFQMVsnc", "start": 83, "title": "Lateral Squat — Mini Band", "source": "ValeoFM — capítulo de agachamento lateral"}}, {"id": 51, "name": "Prancha com toque no ombro", "level": "Avançado", "category": "Core e abdômen", "muscle": "Core e estabilizadores dos ombros", "howto": "Em prancha alta, toque uma mão no ombro oposto alternadamente sem balançar a pelve. A faixa pode ficar acima dos joelhos para desafio adicional.", "sets": "2 séries de 8–12 toques", "caution": "Afaste os pés para ampliar a base.", "regression": "", "demo": {"kind": "video", "id": "DOPYVuQ_Sa0", "start": 257, "title": "Planks with Taps — Mini Band", "source": "ValeoFM — capítulo de prancha com toques"}}];
-const cards=document.getElementById('cards');const search=document.getElementById('search');const level=document.getElementById('level');const category=document.getElementById('category');const count=document.getElementById('count');
-function makeVideo(d){
-  const box=document.createElement('div');box.className='videoBox';
-  if(d.kind==='video'){
-    const tag=document.createElement('span');tag.className='videoTag';tag.textContent='Vídeo demonstrativo';box.appendChild(tag);
-    const actions=document.createElement('div');actions.className='videoAction';
-    const btn=document.createElement('button');btn.className='btn';btn.type='button';btn.textContent='▶ Assistir demonstração';
-    const player=document.createElement('div');player.className='player';player.hidden=true;
-    btn.addEventListener('click',()=>{if(!player.dataset.loaded){const iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(d.id)+(d.start?'?start='+d.start+'&rel=0':'?rel=0');iframe.title='Vídeo demonstrativo: '+d.title;iframe.loading='lazy';iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;player.appendChild(iframe);player.dataset.loaded='1';}player.hidden=!player.hidden;btn.textContent=player.hidden?'▶ Assistir demonstração':'Fechar demonstração';});
-    const a=document.createElement('a');a.className='videoLink';a.href='https://www.youtube.com/watch?v='+encodeURIComponent(d.id)+(d.start?'&t='+d.start+'s':'');a.target='_blank';a.rel='noopener noreferrer';a.textContent='Abrir vídeo diretamente no YouTube ↗';
-    actions.append(btn,player,a);box.appendChild(actions);
-    const note=document.createElement('div');note.className='sourceNote';note.textContent=d.source;box.appendChild(note);
-  }else{
-    const tag=document.createElement('span');tag.className='videoTag search';tag.textContent='Vídeo do exercício não selecionado';box.appendChild(tag);
-    const a=document.createElement('a');a.className='btn secondary';a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(d.query);a.target='_blank';a.rel='noopener noreferrer';a.textContent='▶ Procurar vídeo deste exercício';box.appendChild(a);
-    const note=document.createElement('div');note.className='sourceNote';note.textContent='A busca está escrita para este exercício específico. Confira se o vídeo encontrado mostra o mesmo movimento antes de orientar o aluno.';box.appendChild(note);
-  }
-  return box;
+const exercises = [{"id":1,"name":"Abdução sentada","level":"Iniciante","category":"Glúteos e quadril","muscle":"Glúteo médio","howto":"Sentado, coloque a faixa acima dos joelhos. Afaste os joelhos sem inclinar o tronco e retorne devagar.","sets":"2–3 séries de 12–15","caution":"Mantenha os pés apoiados e evite impulsos.","regression":"","demo":{"kind":"video","id":"wmZkjhXn3Dk","start":0,"title":"Seated Hip Abduction","source":"Vergali — vídeo específico de abdução sentada com faixa"}},{"id":2,"name":"Ponte de glúteos","level":"Iniciante","category":"Glúteos e quadril","muscle":"Glúteo máximo e core","howto":"Deitado, joelhos flexionados e faixa acima dos joelhos. Eleve o quadril contraindo os glúteos; desça com controle.","sets":"2–3 séries de 10–15","caution":"Evite arquear a lombar no topo.","regression":"","demo":{"kind":"video","id":"DOPYVuQ_Sa0","start":151,"title":"Glute Bridge — Mini Band","source":"ValeoFM — capítulo de ponte de glúteos"}},{"id":3,"name":"Clamshell","level":"Iniciante","category":"Glúteos e quadril","muscle":"Rotadores externos do quadril","howto":"Deitado de lado, joelhos flexionados e pés juntos. Abra o joelho superior sem girar a pelve.","sets":"2–3 séries de 12 por lado","caution":"Mantenha o quadril empilhado.","regression":"","demo":{"kind":"video","id":"gB1FLJkAJOY","start":0,"title":"Side-Lying Clamshell","source":"Vergali — clamshell deitado com faixa"}},{"id":4,"name":"Abdução em pé","level":"Iniciante","category":"Glúteos e quadril","muscle":"Glúteo médio","howto":"Com apoio estável, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e retorne.","sets":"2 séries de 10–12 por lado","caution":"Não incline o tronco.","regression":"","demo":{"kind":"video","id":"Hdp9z8ULg8M","start":0,"title":"Mini Band Standing Hip Abduction","source":"QuickCoach — abdução em pé com mini band"}},{"id":5,"name":"Extensão de joelho sentada","level":"Iniciante","category":"Pernas","muscle":"Quadríceps","howto":"Sentado em cadeira firme, posicione a faixa de forma segura conforme o ponto de ancoragem. Estenda o joelho e retorne lentamente.","sets":"2 séries de 10–12 por lado","caution":"Use resistência leve e não force a articulação.","regression":"","demo":{"kind":"video","id":"CtFr_U5D4NQ","start":0,"title":"Seated Knee Extensions","source":"UPEI — extensão de joelho sentada com resistência"}},{"id":6,"name":"Elevação de panturrilha","level":"Iniciante","category":"Pernas","muscle":"Panturrilhas","howto":"Em pé, pés paralelos. Eleve os calcanhares, pause e desça lentamente. A faixa pode ficar acima dos joelhos para estimular alinhamento.","sets":"2–3 séries de 12–15","caution":"Use apoio se necessário.","regression":"","demo":{"kind":"video","id":"K_jsGgztcGU","start":0,"title":"Standing Calf Raise — The Proper Lift","source":"BPI Sports — demonstração do movimento de panturrilha sem mini band"}},{"id":7,"name":"Rotação externa de ombros","level":"Iniciante","category":"Membros superiores","muscle":"Manguito rotador","howto":"Cotovelos junto ao tronco, faixa nas mãos. Afaste as mãos girando os ombros para fora e retorne.","sets":"2 séries de 12–15","caution":"Não afaste os cotovelos do corpo.","regression":"","demo":{"kind":"video","id":"DSo2YDocJVA","start":0,"title":"Mini band external shoulder rotation","source":"Ashley Borden Fitness — rotação externa com mini band"}},{"id":8,"name":"Pull apart","level":"Iniciante","category":"Membros superiores","muscle":"Deltoides posteriores e parte superior das costas","howto":"Segure a faixa à frente na altura do peito. Afaste as mãos até aproximar as escápulas e retorne.","sets":"2 séries de 12–15","caution":"Mantenha ombros longe das orelhas.","regression":"","demo":{"kind":"video","id":"ZlDTAiLvjxg","start":112,"title":"Arms Pull Apart — Mini Band","source":"ValeoFM — capítulo de pull apart"}},{"id":9,"name":"Caminhada lateral","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteo médio","howto":"Faixa acima dos joelhos ou nos tornozelos. Flexione levemente quadris e joelhos e dê passos laterais controlados.","sets":"2–3 séries de 8–12 passos por lado","caution":"Não arraste os pés nem deixe os joelhos colapsarem.","regression":"","demo":{"kind":"video","id":"qfyhp1iq-FM","start":0,"title":"Mini Band Lateral Walk","source":"QuickCoach — caminhada lateral"}},{"id":10,"name":"Monster walk","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteos e estabilizadores do quadril","howto":"Faixa nos tornozelos ou acima dos joelhos. Em semiagachamento, caminhe à frente e para trás mantendo tensão.","sets":"2–3 séries de 8–10 passos","caution":"Mantenha base estável.","regression":"","demo":{"kind":"video","id":"7Pc-pO6Ddro","start":0,"title":"Monster Walk","source":"Vergali — monster walk com faixa"}},{"id":11,"name":"Agachamento com mini band","level":"Intermediário","category":"Pernas","muscle":"Quadríceps e glúteos","howto":"Faixa acima dos joelhos. Afaste levemente os joelhos, sente o quadril para trás e agache; suba controlando.","sets":"3 séries de 10–12","caution":"Joelhos acompanham a direção dos pés.","regression":"","demo":{"kind":"video","id":"2zAiiyHQkKM","start":0,"title":"NT Loop Mini Band Squat","source":"NT Loop — agachamento com mini band"}},{"id":12,"name":"Agachamento com pulsação","level":"Intermediário","category":"Pernas","muscle":"Quadríceps e glúteos","howto":"Desça até amplitude confortável e faça pequenas flexões sem perder alinhamento; retorne à posição inicial.","sets":"2 séries de 10–12 pulsos","caution":"Não relaxe a tensão da faixa.","regression":"","demo":{"kind":"video","id":"2qw3mNxZbeI","start":0,"title":"Banded Squats","source":"UW-Green Bay UREC — agachamento com mini band e pulsação"}},{"id":13,"name":"Coice em quatro apoios","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteo máximo","howto":"Em quatro apoios, faixa acima dos joelhos. Leve um pé para trás e para cima mantendo joelho flexionado; retorne.","sets":"2–3 séries de 10–12 por lado","caution":"Evite rodar a pelve ou arquear a lombar.","regression":"","demo":{"kind":"video","id":"bl0VZ9bn2L4","start":0,"title":"Donkey Kick","source":"Vergali — donkey kick com faixa"}},{"id":14,"name":"Fire hydrant","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteo médio","howto":"Em quatro apoios, eleve um joelho lateralmente sem deslocar o tronco e retorne com controle.","sets":"2–3 séries de 10–12 por lado","caution":"Mantenha a coluna neutra.","regression":"","demo":{"kind":"video","id":"UgexEwPBCEM","start":0,"title":"NT Loop Mini Band Fire Hydrant","source":"NT Loop — fire hydrant com mini band"}},{"id":15,"name":"Afundo reverso","level":"Intermediário","category":"Pernas","muscle":"Quadríceps e glúteos","howto":"Faixa acima dos joelhos. Dê um passo para trás, flexione os dois joelhos e retorne empurrando o chão.","sets":"2–3 séries de 8–10 por lado","caution":"Use apoio se precisar de equilíbrio.","regression":"","demo":{"kind":"video","id":"WTFSEhwRuQk","start":0,"title":"Mini Band Reverse Lunge","source":"QuickCoach — afundo reverso com mini band"}},{"id":16,"name":"Dead bug com resistência","level":"Intermediário","category":"Core e abdômen","muscle":"Core profundo","howto":"Deitado, mantenha a lombar estável. Estenda braço e perna opostos contra a resistência sem perder o controle do tronco.","sets":"2 séries de 8–10 por lado","caution":"Reduza a amplitude se a lombar arquear.","regression":"","demo":{"kind":"video","id":"J7axDsvrmSo","start":0,"title":"Mini Band Resisted Dead Bug","source":"QuickCoach — dead bug com mini band"}},{"id":17,"name":"Prancha com abertura de pernas","level":"Intermediário","category":"Core e abdômen","muscle":"Core e glúteos","howto":"Em prancha alta ou antebraços, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e alterne.","sets":"2 séries de 8–10 por lado","caution":"Evite balançar a pelve.","regression":"","demo":{"kind":"video","id":"GJwjCKu-weI","start":745,"title":"Unilateral Plank Open and Close — Mini Band","source":"Yangfit Brasil — capítulo 12:25; variação unilateral de abertura em prancha"}},{"id":18,"name":"Rosca bíceps","level":"Intermediário","category":"Membros superiores","muscle":"Bíceps","howto":"Com a faixa presa sob os pés ou segura nas mãos, flexione os cotovelos e retorne lentamente.","sets":"2–3 séries de 10–15","caution":"Mantenha cotovelos próximos ao tronco.","regression":"","demo":{"kind":"video","id":"ZlDTAiLvjxg","start":307,"title":"Bicep Curls — Mini Band","source":"ValeoFM — capítulo de rosca bíceps"}},{"id":19,"name":"Extensão de tríceps","level":"Intermediário","category":"Membros superiores","muscle":"Tríceps","howto":"Segure a faixa com tensão segura e estenda os cotovelos contra a resistência; retorne devagar.","sets":"2 séries de 10–12","caution":"Evite compensar com a lombar.","regression":"","demo":{"kind":"video","id":"WE5COXQMWu4","start":127,"title":"Tricep Extension — Mini Band","source":"ValeoFM — capítulo de extensão de tríceps"}},{"id":20,"name":"Desenvolvimento de ombros","level":"Intermediário","category":"Membros superiores","muscle":"Deltoides","howto":"Com faixa sob os pés e mãos segurando as pontas, empurre as mãos para cima e retorne.","sets":"2 séries de 10–12","caution":"Use resistência leve e amplitude sem dor.","regression":"","demo":{"kind":"video","id":"_9fRbc_edcA","start":0,"title":"Mini Band Overhead Press","source":"Unbroken Fitness Solutions — desenvolvimento com mini band"}},{"id":21,"name":"Ponte unilateral","level":"Avançado","category":"Glúteos e quadril","muscle":"Glúteos e estabilizadores do core","howto":"Deitado, uma perna apoiada e outra elevada. Eleve o quadril sem deixar a pelve girar; desça controlando.","sets":"2–3 séries de 8–10 por lado","caution":"Comece sem faixa se necessário.","regression":"","demo":{"kind":"video","id":"FHSqpmjAlxE","start":0,"title":"NT Loop Mini Band Single-leg Hip Bridge","source":"NT Loop — ponte unilateral"}},{"id":22,"name":"Agachamento unilateral assistido","level":"Avançado","category":"Pernas","muscle":"Quadríceps e glúteos","howto":"Com apoio firme, realize agachamento em uma perna até amplitude controlada. A faixa acima dos joelhos pode dar feedback de alinhamento.","sets":"2 séries de 6–8 por lado","caution":"Priorize estabilidade; não force profundidade.","regression":"Use apoio firme e amplitude pequena; não faça sem avaliação de equilíbrio.","demo":{"kind":"video","id":"QC2WFQMVsnc","start":38,"title":"Single Leg Box Squat — Mini Band","source":"ValeoFM — capítulo de agachamento unilateral para caixa"}},{"id":23,"name":"Afundo cruzado","level":"Avançado","category":"Pernas","muscle":"Glúteos e quadríceps","howto":"Leve uma perna diagonalmente para trás, flexione os joelhos e retorne. Mantenha a pelve estável.","sets":"2–3 séries de 8 por lado","caution":"Use amplitude confortável.","regression":"","demo":{"kind":"video","id":"7SB_MFDEvt4","start":0,"title":"Curtsy Lunges: Exercise Demonstration","source":"Dr. Jacob Goodin — demonstração específica do afundo cruzado; sem mini band no vídeo"}},{"id":24,"name":"Agachamento com salto","level":"Avançado","category":"Funcional","muscle":"Quadríceps, glúteos e panturrilhas","howto":"Com faixa acima dos joelhos, faça agachamento e salte baixo; aterrisse suavemente e estabilize.","sets":"2 séries de 6–8","caution":"Somente para alunos aptos a saltar e aterrissar com controle.","regression":"Versão sem salto: agache e suba elevando os calcanhares, se isso for confortável.","demo":{"kind":"video","id":"GBWUSPetLmw","start":0,"title":"Mini Band Squat Jump Demo","source":"bStrong Personal Training — salto com mini band"}},{"id":25,"name":"Prancha com abertura dinâmica","level":"Avançado","category":"Core e abdômen","muscle":"Core e glúteos","howto":"Em prancha alta, afaste alternadamente os pés contra a faixa sem girar o quadril.","sets":"2 séries de 8–10 por lado","caution":"Regresse apoiando os joelhos.","regression":"Para facilitar, faça em pé segurando uma cadeira ou retire a faixa.","demo":{"kind":"video","id":"b5xv8kpfHG4","start":1775,"title":"Mini Band High Plank Jacks","source":"Jason Houston — capítulo 29:35; abertura dinâmica dos pés em prancha"}},{"id":26,"name":"Bear crawl com mini band","level":"Avançado","category":"Funcional","muscle":"Core, ombros e quadril","howto":"Em quatro apoios com joelhos suspensos, avance mão e pé opostos em passos curtos mantendo o tronco estável.","sets":"2 séries de 6–8 passos","caution":"Comece sem faixa e em percurso curto.","regression":"Para facilitar, mantenha os joelhos no chão e retire a faixa.","demo":{"kind":"video","id":"L29zQioXcgU","start":0,"title":"Banded Bear Crawl","source":"TrainingPeaks — demonstração de bear crawl com faixa acima dos joelhos"}},{"id":27,"name":"Stiff unilateral","level":"Avançado","category":"Pernas","muscle":"Posterior de coxa e glúteos","howto":"Em uma perna, incline o tronco à frente enquanto a outra perna vai para trás. Retorne contraindo o glúteo.","sets":"2 séries de 8 por lado","caution":"Use apoio e faixa apenas se a montagem for segura.","regression":"Faça com uma mão apoiada em cadeira firme e sem faixa no início.","demo":{"kind":"video","id":"Up85XvN5mJA","start":0,"title":"Resistance Band 1 Leg RDL","source":"Running with Bacon — stiff unilateral com faixa de resistência; não é mini loop"}},{"id":28,"name":"Afundo lateral","level":"Avançado","category":"Pernas","muscle":"Adutores e glúteos","howto":"Dê um passo amplo para o lado, flexione o joelho dessa perna e mantenha a outra estendida; retorne.","sets":"2–3 séries de 8 por lado","caution":"Mantenha o pé apoiado e o joelho alinhado.","regression":"","demo":{"kind":"video","id":"DOPYVuQ_Sa0","start":192,"title":"Side Lunge — Mini Band","source":"ValeoFM — capítulo de afundo lateral"}},{"id":29,"name":"Abdução de quadril deitado","level":"Iniciante","category":"Glúteos e quadril","muscle":"Glúteo médio","howto":"Deitado de lado, faixa acima dos joelhos ou tornozelos. Eleve a perna superior sem girar o pé para cima.","sets":"2 séries de 12 por lado","caution":"Evite inclinar a pelve para trás.","regression":"","demo":{"kind":"video","id":"2QHeHxLsrZs","start":0,"title":"Side-Lying Hip Abduction","source":"Vergali — abdução de quadril deitado com faixa"}},{"id":30,"name":"Extensão de quadril em pé","level":"Iniciante","category":"Glúteos e quadril","muscle":"Glúteo máximo","howto":"Com apoio, faixa nos tornozelos. Leve uma perna para trás sem arquear a lombar e retorne.","sets":"2 séries de 10–12 por lado","caution":"Movimento curto e controlado.","regression":"","demo":{"kind":"video","id":"DOPYVuQ_Sa0","start":126,"title":"Standing Kickback — Mini Band","source":"ValeoFM — capítulo de extensão de quadril em pé"}},{"id":31,"name":"Marcha com mini band","level":"Iniciante","category":"Mobilidade e estabilidade","muscle":"Flexores do quadril e core","howto":"Faixa acima dos joelhos. Eleve alternadamente os joelhos mantendo tronco ereto e tensão leve.","sets":"2 séries de 30–40 segundos","caution":"Use apoio próximo se necessário.","regression":"","demo":{"kind":"video","id":"QC2WFQMVsnc","start":10,"title":"Marching — Mini Band","source":"ValeoFM — capítulo de marcha com mini band"}},{"id":32,"name":"Passo diagonal","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteos e estabilizadores","howto":"Com faixa nos tornozelos, dê passos diagonais à frente e retorne mantendo joelhos alinhados.","sets":"2 séries de 8 passos por direção","caution":"Evite cruzar os pés.","regression":"","demo":{"kind":"video","id":"QC2WFQMVsnc","start":53,"title":"Linear Diagonal Walking — Mini Band","source":"ValeoFM — caminhada diagonal linear"}},{"id":33,"name":"Ponte com abdução","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteo máximo e médio","howto":"Na ponte, mantenha quadril elevado e abra os joelhos contra a faixa; feche sem perder a posição.","sets":"2–3 séries de 10–12","caution":"Não deixe o quadril cair.","regression":"","demo":{"kind":"video","id":"yh3PvMb2ohs","start":0,"title":"Glute Bridge with Abduction","source":"Vergali — ponte de glúteos com abdução"}},{"id":34,"name":"Ponte com marcha","level":"Intermediário","category":"Core e abdômen","muscle":"Glúteos e core","howto":"Mantenha a ponte elevada e retire um pé do chão por vez, alternando sem inclinar a pelve.","sets":"2 séries de 8 por lado","caution":"Regresse para ponte bilateral.","regression":"","demo":{"kind":"video","id":"EkOpRYgC7MI","start":0,"title":"NT Loop Mini Band Hip Lift March","source":"NT Loop — elevação de quadril com marcha"}},{"id":35,"name":"Agachamento isométrico","level":"Intermediário","category":"Pernas","muscle":"Quadríceps e glúteos","howto":"Desça até uma posição confortável e sustente, mantendo pressão suave dos joelhos contra a faixa.","sets":"2–3 séries de 20–30 segundos","caution":"Respire continuamente.","regression":"","demo":{"kind":"video","id":"B1-hZqV0ZZg","start":1003,"title":"Isometric Chair with Abduction — Mini Band","source":"Yangfit Brasil — capítulo 16:43; isometria na cadeira com abdução"}},{"id":36,"name":"Abdução em quatro apoios com extensão","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteos","howto":"Em quatro apoios, abra o joelho e estenda parcialmente a perna; retorne com controle.","sets":"2 séries de 8–10 por lado","caution":"Evite rotação do tronco.","regression":"","demo":{"kind":"video","id":"_qnEX4kPvsw","start":0,"title":"NT Loop Mini Band Quadruped Straight Leg Hip Abduction","source":"NT Loop — abdução de quadril em quatro apoios com perna estendida"}},{"id":37,"name":"Prancha lateral com abdução","level":"Avançado","category":"Core e abdômen","muscle":"Oblíquos e glúteo médio","howto":"Em prancha lateral adaptada ou completa, eleve a perna superior contra a faixa e retorne.","sets":"2 séries de 6–8 por lado","caution":"Faça a versão com joelho apoiado se necessário.","regression":"Comece com joelho de baixo apoiado; use apoio e supervisão.","demo":{"kind":"video","id":"c1YG7R5SrkM","start":0,"title":"How to Side Plank with Hip Abduction: Mini Band Glute Abs Exercise","source":"Nick Tumminello — prancha lateral com abdução"}},{"id":38,"name":"Mountain climber com faixa","level":"Avançado","category":"Funcional","muscle":"Core e flexores do quadril","howto":"Em prancha alta, alterne joelhos em direção ao peito mantendo a faixa nos pés ou tornozelos e o tronco firme.","sets":"2 séries de 20–30 segundos","caution":"Não deixe a lombar afundar.","regression":"Alternativa mais simples: em pé, eleve os joelhos alternadamente com apoio próximo.","demo":{"kind":"video","id":"DOPYVuQ_Sa0","start":228,"title":"Mountain Climbers — Mini Band","source":"ValeoFM — capítulo de mountain climber"}},{"id":39,"name":"Flexão de braço com faixa","level":"Avançado","category":"Membros superiores","muscle":"Peitoral, tríceps e core","howto":"A faixa pode ser posicionada nas costas e segura sob as mãos, somente se estável. Faça flexão controlada.","sets":"2 séries de 6–10","caution":"Use versão com joelhos apoiados e confira a faixa.","regression":"Alternativa mais simples: flexão na parede, sem faixa.","demo":{"kind":"video","id":"nRWlyfYfRjg","start":0,"title":"Mini Band Activated Push Ups","source":"BarBend — demonstração específica de flexão com mini band nos punhos"}},{"id":40,"name":"Remada sentada com faixa","level":"Iniciante","category":"Membros superiores","muscle":"Costas e bíceps","howto":"Sentado, passe a faixa pelos pés com pegada firme. Puxe cotovelos para trás e retorne lentamente.","sets":"2–3 séries de 12","caution":"Não arredonde a lombar; confira a fixação.","regression":"","demo":{"kind":"video","id":"ZlDTAiLvjxg","start":254,"title":"Seated Low Row — Mini Band","source":"ValeoFM — capítulo de remada baixa sentada"}},{"id":41,"name":"Remada alta aberta","level":"Intermediário","category":"Membros superiores","muscle":"Deltoides posteriores e costas","howto":"Segure a faixa à frente e puxe as mãos para trás e para fora, aproximando as escápulas.","sets":"2 séries de 12","caution":"Evite elevar os ombros.","regression":"","demo":{"kind":"video","id":"Pq6lHKqaLSk","start":0,"title":"Resistance Band High Row","source":"Tony Irwin — demonstração específica de remada alta; usa faixa longa ancorada, não mini band"}},{"id":42,"name":"Press de peito sentado","level":"Intermediário","category":"Membros superiores","muscle":"Peitoral e tríceps","howto":"Passe a faixa atrás das costas, segure as pontas e empurre as mãos à frente; retorne controlando.","sets":"2 séries de 10–12","caution":"Não use faixa danificada ou escorregadia.","regression":"","demo":{"kind":"video","id":"BC5b_K1ZkLU","start":0,"title":"Seated Resistance Band Chest Press","source":"CreekTV — demonstração específica do press de peito sentado; usa faixa longa, não mini band"}},{"id":43,"name":"Elevação lateral de braços","level":"Intermediário","category":"Membros superiores","muscle":"Deltoides","howto":"Com faixa sob os pés e mãos segurando as pontas, eleve os braços lateralmente até amplitude confortável.","sets":"2 séries de 10","caution":"Mantenha cotovelos levemente flexionados.","regression":"","demo":{"kind":"video","id":"DPWciUzPOJM","start":33,"title":"Arm Bent Lateral Raise — Mini Band","source":"ValeoFM — capítulo de elevação lateral com cotovelos flexionados"}},{"id":44,"name":"Rotação de tronco em pé","level":"Intermediário","category":"Core e abdômen","muscle":"Oblíquos","howto":"Segure a faixa com tensão leve e gire o tronco em amplitude controlada, mantendo quadris estáveis.","sets":"2 séries de 10 por lado","caution":"Não force a rotação lombar.","regression":"","demo":{"kind":"video","id":"_fnFLJg4emM","start":0,"title":"Standing Trunk Rotation with Band","source":"Next Level Physical Therapy — rotação de tronco em pé; usa faixa de resistência ancorada"}},{"id":45,"name":"Passada lateral em semiagachamento","level":"Intermediário","category":"Funcional","muscle":"Glúteos e quadríceps","howto":"Com faixa acima dos joelhos, mantenha semiagachamento e alterne passos laterais mantendo a tensão.","sets":"2 séries de 8 passos por lado","caution":"Tronco estável e passos curtos.","regression":"","demo":{"kind":"video","id":"Sca9Rch17qg","start":0,"title":"Mini Band Lateral Squat Walk","source":"Claire Donahoe — caminhada lateral em semiagachamento"}},{"id":46,"name":"Agachamento com elevação de joelho","level":"Avançado","category":"Funcional","muscle":"Glúteos, quadríceps e core","howto":"Faça um agachamento e, ao subir, eleve um joelho contra a resistência. Alterne os lados.","sets":"2 séries de 8 por lado","caution":"Controle o equilíbrio antes de acelerar.","regression":"","demo":{"kind":"video","id":"b5xv8kpfHG4","start":1115,"title":"Mini band squat w/ alternating leg lift","source":"Jason Houston — capítulo 18:35; agachamento alternando elevação da perna"}},{"id":47,"name":"Skater step com faixa","level":"Avançado","category":"Funcional","muscle":"Glúteos e estabilizadores","howto":"Faça deslocamentos laterais alternados com aterrissagem controlada, mantendo a faixa nos tornozelos.","sets":"2 séries de 20 segundos","caution":"Comece sem salto.","regression":"Comece com passos laterais sem salto e com apoio próximo.","demo":{"kind":"video","id":"aaW67Wikjig","start":0,"title":"Mini Band Skater Jumps — No Foot Landing","source":"QuickCoach — skater jump com mini band; versão com salto, avançada"}},{"id":48,"name":"Agachamento sumô com faixa","level":"Intermediário","category":"Pernas","muscle":"Adutores e glúteos","howto":"Pés afastados e pontas levemente abertas, faixa acima dos joelhos. Agache mantendo joelhos alinhados.","sets":"3 séries de 10–12","caution":"Não force a abertura dos pés.","regression":"","demo":{"kind":"video","id":"HP5ZF0yCkJs","start":197,"title":"Resistance Band Sumo Squat","source":"Total Body Training — capítulo 3:17; sumô com mini band"}},{"id":49,"name":"Abdução em pé com pausa","level":"Intermediário","category":"Glúteos e quadril","muscle":"Glúteo médio","howto":"Afaste a perna lateralmente contra a faixa, segure 2 segundos e retorne lentamente.","sets":"2 séries de 10 por lado","caution":"Evite inclinar o tronco.","regression":"","demo":{"kind":"video","id":"Hdp9z8ULg8M","start":0,"title":"Mini Band Standing Hip Abduction","source":"QuickCoach — abdução em pé; a pausa pode ser aplicada conforme orientação escrita"}},{"id":50,"name":"Agachamento lateral alternado","level":"Avançado","category":"Funcional","muscle":"Quadríceps, adutores e glúteos","howto":"Alterne agachamentos laterais de um lado para o outro, mantendo controle e resistência da faixa.","sets":"2 séries de 8 por lado","caution":"Reduza a amplitude se perder alinhamento.","regression":"","demo":{"kind":"video","id":"QC2WFQMVsnc","start":83,"title":"Lateral Squat — Mini Band","source":"ValeoFM — capítulo de agachamento lateral"}},{"id":51,"name":"Prancha com toque no ombro","level":"Avançado","category":"Core e abdômen","muscle":"Core e estabilizadores dos ombros","howto":"Em prancha alta, toque uma mão no ombro oposto alternadamente sem balançar a pelve. A faixa pode ficar acima dos joelhos para desafio adicional.","sets":"2 séries de 8–12 toques","caution":"Afaste os pés para ampliar a base.","regression":"","demo":{"kind":"video","id":"DOPYVuQ_Sa0","start":257,"title":"Planks with Taps — Mini Band","source":"ValeoFM — capítulo de prancha com toques"}}];
+const STORAGE_MODE='renovare-access-mode-v1'; // sessionStorage: a escolha vale durante esta aba/sessão
+const STORAGE_FAV='renovare-favorites-v1';
+let currentMode='normal';
+let currentView='exercises';
+let activeProgram=null;
+let favorites=new Set(JSON.parse(localStorage.getItem(STORAGE_FAV)||'[]'));
+
+function enterSite(mode){
+  currentMode=mode;
+  sessionStorage.setItem(STORAGE_MODE,mode);
+  applyMode();
+  document.getElementById('welcomeScreen').classList.add('hidden');
+  document.getElementById('siteApp').classList.remove('hidden');
+  showView('exercises');
 }
-function render(){const q=search.value.trim().toLocaleLowerCase('pt-BR');const l=level.value;const c=category.value;const filtered=exercises.filter(e=>(!l||e.level===l)&&(!c||e.category===c)&&(!q||[e.name,e.category,e.muscle].join(' ').toLocaleLowerCase('pt-BR').includes(q)));cards.innerHTML='';count.textContent=filtered.length+' exercício(s) encontrado(s) de '+exercises.length+'.';if(!filtered.length){const p=document.createElement('div');p.className='empty';p.textContent='Nenhum exercício encontrado. Tente outra palavra ou remova algum filtro.';cards.appendChild(p);return;}
-for(const e of filtered){const card=document.createElement('article');card.className='card';const top=document.createElement('div');top.className='cardtop';const n=document.createElement('span');n.className='num';n.textContent='EXERCÍCIO '+String(e.id).padStart(2,'0');const pill=document.createElement('span');pill.className='pill';pill.textContent=e.level;top.append(n,pill);const h=document.createElement('h2');h.textContent=e.name;const meta=document.createElement('p');meta.className='meta';meta.textContent=e.category+' • '+e.muscle;card.append(top,h,meta,makeVideo(e.demo));const details=document.createElement('details');details.className='howto';const summary=document.createElement('summary');summary.textContent='Ver orientações passo a passo';const p=document.createElement('p');p.textContent=e.howto;const sets=document.createElement('p');sets.innerHTML='<strong>Sugestão geral:</strong> '+e.sets;const care=document.createElement('div');care.className='care';care.innerHTML='<strong>Atenção:</strong> '+e.caution;details.append(summary,p,sets,care);if(e.regression){const reg=document.createElement('div');reg.className='regression';reg.innerHTML='<strong>Opção mais simples:</strong> '+e.regression;details.append(reg);}card.appendChild(details);cards.appendChild(card);}}
-[search,level,category].forEach(el=>el.addEventListener('input',render));render();
-</script></body></html>
+function applyMode(){
+  document.body.classList.toggle('simple-mode',currentMode==='simple');
+  const toggle=document.getElementById('modeToggle');
+  if(toggle) toggle.textContent=currentMode==='simple'?'Usar visual completo':'Usar visual simplificado';
+}
+function toggleMode(){
+  currentMode=currentMode==='simple'?'normal':'simple';
+  sessionStorage.setItem(STORAGE_MODE,currentMode);
+  applyMode();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleMenu(){
+  const nav=document.getElementById('mainNav');const button=document.querySelector('.mobile-menu');
+  const opened=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(opened));button.setAttribute('aria-label',opened?'Fechar menu':'Abrir menu');
+}
+function showView(view){
+  currentView=view;activeProgram=null;
+  document.querySelectorAll('.content-view').forEach(el=>el.classList.add('hidden'));
+  const target=document.getElementById('view-'+view);if(target)target.classList.remove('hidden');
+  document.querySelectorAll('.nav [data-view]').forEach(btn=>{if(btn.dataset.view===view)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current')});
+  document.getElementById('mainNav').classList.remove('open');
+  const menu=document.querySelector('.mobile-menu');if(menu){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Abrir menu')}
+  if(view==='favorites')renderFavorites();
+  if(view==='exercises')renderExercises();
+  window.scrollTo({top:document.querySelector('.site-header').offsetTop,behavior:'smooth'});
+}
+function setCategory(category){
+  document.getElementById('categoryFilter').value=category;
+  document.querySelectorAll('.category-btn').forEach(btn=>btn.classList.toggle('active',btn.dataset.category===category));
+  showView('exercises');renderExercises();
+}
+function clearFilters(){
+  document.getElementById('searchInput').value='';document.getElementById('levelFilter').value='';document.getElementById('categoryFilter').value='';
+  document.querySelectorAll('.category-btn').forEach((btn,i)=>btn.classList.toggle('active',i===0));
+  activeProgram=null;renderExercises();
+}
+function openProgram(type){
+  if(['Iniciante','Glúteos e quadril','Core e abdômen'].includes(type)){
+    document.getElementById('levelFilter').value=type==='Iniciante'?'Iniciante':'';
+    document.getElementById('categoryFilter').value=type==='Iniciante'?'':type;
+  }
+  activeProgram=null;showView('exercises');renderExercises();
+}
+function saveFavorites(){localStorage.setItem(STORAGE_FAV,JSON.stringify([...favorites]));}
+function toggleFavorite(id){
+  if(favorites.has(id))favorites.delete(id);else favorites.add(id);
+  saveFavorites();renderExercises();if(currentView==='favorites')renderFavorites();
+}
+function createVideoBox(exercise){
+  const wrap=document.createElement('div');wrap.className='thumb-wrap';
+  const demo=exercise.demo||{};const videoId=demo.id;
+  const image=document.createElement('img');image.className='thumb';image.alt='Imagem de prévia do vídeo: '+exercise.name;image.loading='lazy';image.src=videoId?'https://i.ytimg.com/vi/'+encodeURIComponent(videoId)+'/hqdefault.jpg':'';
+  const fallback=document.createElement('div');fallback.className='thumb-fallback';fallback.textContent='▶';fallback.setAttribute('aria-hidden','true');
+  image.onerror=()=>{image.style.display='none';fallback.style.display='grid'};
+  if(!videoId){image.style.display='none';fallback.style.display='grid'}
+  const overlay=document.createElement('div');overlay.className='play-overlay';
+  const play=document.createElement('button');play.className='play-btn';play.type='button';play.textContent='▶';play.setAttribute('aria-label','Assistir vídeo demonstrativo de '+exercise.name);
+  play.addEventListener('click',()=>playVideo(wrap,exercise));
+  overlay.appendChild(play);wrap.append(image,fallback,overlay);
+  return wrap;
+}
+function playVideo(wrap,exercise){
+  const player=document.createElement('iframe');const d=exercise.demo||{};
+  player.className='inline-player video-expanded';player.title='Vídeo demonstrativo: '+exercise.name;player.loading='lazy';player.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';player.allowFullscreen=true;
+  player.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(d.id)+(d.start?'?start='+d.start+'&autoplay=1&rel=0':'?autoplay=1&rel=0');
+  wrap.replaceWith(player);
+}
+function createExerciseCard(e){
+  const card=document.createElement('article');card.className='exercise-card';
+  const thumb=createVideoBox(e);const body=document.createElement('div');body.className='card-body';
+  const top=document.createElement('div');top.className='card-meta-top';
+  const num=document.createElement('span');num.className='exercise-number';num.textContent='EXERCÍCIO '+String(e.id).padStart(2,'0');
+  const level=document.createElement('span');level.className='level-pill';level.textContent=e.level;top.append(num,level);
+  const title=document.createElement('h3');title.textContent=e.name;
+  const meta=document.createElement('p');meta.className='muscle-line';meta.textContent=e.category+' • '+e.muscle;
+  const tags=document.createElement('div');tags.className='tag-row';
+  [e.category,'Mini Band'].forEach(t=>{const tag=document.createElement('span');tag.className='tag';tag.textContent=t;tags.appendChild(tag)});
+  const actions=document.createElement('div');actions.className='card-actions';
+  const watch=document.createElement('button');watch.className='watch-btn';watch.type='button';watch.textContent='▶ Assistir vídeo';watch.addEventListener('click',()=>{const currentThumb=card.querySelector('.thumb-wrap');if(currentThumb){playVideo(currentThumb,e);watch.textContent='Vídeo aberto';watch.disabled=true;}});
+  const fav=document.createElement('button');fav.className='favorite-btn';fav.type='button';fav.textContent=favorites.has(e.id)?'♥':'♡';fav.setAttribute('aria-pressed',String(favorites.has(e.id)));fav.setAttribute('aria-label',(favorites.has(e.id)?'Remover dos':'Adicionar aos')+' favoritos: '+e.name);fav.addEventListener('click',()=>toggleFavorite(e.id));
+  actions.append(watch,fav);body.append(top,title,meta,tags,actions);
+  const details=document.createElement('details');details.className='card-details';
+  const summary=document.createElement('summary');summary.textContent='Ver orientações passo a passo';
+  const how=document.createElement('p');how.className='detail-copy';how.textContent=e.howto;
+  const sets=document.createElement('p');sets.className='detail-copy';const label=document.createElement('span');label.className='detail-label';label.textContent='Sugestão geral: ';sets.append(label,document.createTextNode(e.sets||'Ajustar com o professor.'));
+  const care=document.createElement('div');care.className='care-box';const careLabel=document.createElement('span');careLabel.className='detail-label';careLabel.textContent='Atenção: ';care.append(careLabel,document.createTextNode(e.caution||'Faça o movimento com controle.'));
+  const source=document.createElement('p');source.className='detail-copy';const sourceLabel=document.createElement('span');sourceLabel.className='detail-label';sourceLabel.textContent='Referência do vídeo: ';source.append(sourceLabel,document.createTextNode((e.demo&&e.demo.title?e.demo.title+'. ':'')+(e.demo&&e.demo.source?e.demo.source:'')));
+  const sourceLink=document.createElement('a');sourceLink.href='https://www.youtube.com/watch?v='+encodeURIComponent(e.demo.id)+(e.demo.start?'&t='+e.demo.start+'s':'');sourceLink.target='_blank';sourceLink.rel='noopener noreferrer';sourceLink.textContent='Abrir vídeo diretamente no YouTube ↗';sourceLink.style.cssText='display:inline-block;color:#14543f;font-weight:800;margin:4px 0 10px';
+  details.append(summary,how,sets,care,source,sourceLink);
+  if(e.regression){const reg=document.createElement('p');reg.className='detail-copy';const regLabel=document.createElement('span');regLabel.className='detail-label';regLabel.textContent='Opção mais simples: ';reg.append(regLabel,document.createTextNode(e.regression));details.append(reg)}
+  const speech=document.createElement('button');speech.className='speech-btn';speech.type='button';speech.textContent='🔊 Ouvir orientações';speech.addEventListener('click',()=>speakText(e.name+'. '+e.howto+'. Sugestão geral: '+(e.sets||'consulte o professor')+'. Atenção: '+(e.caution||'')));
+  details.append(speech);
+  card.append(thumb,body,details);return card;
+}
+function getFiltered(){
+  const q=document.getElementById('searchInput').value.trim().toLocaleLowerCase('pt-BR');
+  const level=document.getElementById('levelFilter').value;const category=document.getElementById('categoryFilter').value;
+  return exercises.filter(e=>(!level||e.level===level)&&(!category||e.category===category)&&(!q||[e.name,e.category,e.muscle].join(' ').toLocaleLowerCase('pt-BR').includes(q)));
+}
+function renderExercises(){
+  const grid=document.getElementById('exerciseGrid');if(!grid)return;grid.innerHTML='';
+  let filtered=getFiltered();if(activeProgram)filtered=filtered.filter(e=>activeProgram.includes(e.id));
+  document.getElementById('resultsCount').textContent=filtered.length+' exercício(s) encontrados de '+exercises.length+'.';
+  if(!filtered.length){const empty=document.createElement('div');empty.className='empty-state';empty.textContent='Não encontramos exercícios com esses filtros. Tente outra palavra ou limpe os filtros.';grid.appendChild(empty);return}
+  filtered.forEach(e=>grid.appendChild(createExerciseCard(e)));
+}
+function renderFavorites(){
+  const grid=document.getElementById('favoritesGrid');grid.innerHTML='';const items=exercises.filter(e=>favorites.has(e.id));
+  if(!items.length){const empty=document.createElement('div');empty.className='empty-state';empty.innerHTML='<strong>Você ainda não salvou favoritos.</strong><br>Toque no coração de um exercício para guardá-lo nesta lista.';grid.appendChild(empty);return}
+  items.forEach(e=>grid.appendChild(createExerciseCard(e)));
+}
+function speakText(text){
+  if(!('speechSynthesis' in window)){alert('A leitura em voz alta não está disponível neste navegador.');return}
+  window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang='pt-BR';utterance.rate=0.9;window.speechSynthesis.speak(utterance);
+}
+['searchInput','levelFilter','categoryFilter'].forEach(id=>document.getElementById(id).addEventListener('input',renderExercises));
+
+// Na primeira visita, apresenta a escolha de visualização. Depois, respeita a preferência salva.
+const params=new URLSearchParams(window.location.search);
+if(params.has('escolher'))sessionStorage.removeItem(STORAGE_MODE);
+const savedMode=sessionStorage.getItem(STORAGE_MODE);
+if(savedMode==='simple'||savedMode==='normal')enterSite(savedMode);
+</script>
+</body>
+</html>
