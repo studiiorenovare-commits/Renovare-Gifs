@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173f34">
+<meta name="description" content="Biblioteca RENOVARE de exercícios com mini band, com orientações simples, animações e vídeos de demonstração.">
+<title>RENOVARE | Biblioteca Mini Band</title>
+<style>
+:root{--green:#173f34;--green2:#245b4b;--mint:#e8f1eb;--paper:#f5f7f5;--ink:#172b24;--muted:#4d6158;--line:#cbd8d0;--gold:#f2d79c;--white:#fff;--font:19px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:var(--font)/1.58 Arial,Helvetica,sans-serif}
+button,input,select{font:inherit}
+a{color:#064e3b}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:4px solid #e1a82e;outline-offset:3px}
+.hero{background:var(--green);color:white;padding:clamp(22px,4vw,42px) 18px 30px}
+.hero-inner{max-width:1150px;margin:auto}
+.brand{font-size:17px;font-weight:800;letter-spacing:.18em}
+.hero h1{font-size:clamp(30px,4.3vw,48px);line-height:1.12;margin:12px 0 8px}
+.hero p{margin:0;color:#edf5f0;font-size:clamp(18px,2vw,22px);max-width:760px}
+.top-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.access-btn{border:2px solid #d6e9de;border-radius:12px;background:#fff;color:var(--green);padding:11px 16px;min-height:50px;font-weight:800;cursor:pointer}
+.wrap{max-width:1150px;margin:auto;padding:22px 16px 64px}
+.intro{font-size:20px;max-width:900px;margin:0 0 16px}
+.notice{border-left:6px solid #b78327;background:#fff8e8;padding:16px 18px;border-radius:12px;margin:18px 0 24px;color:#3f3522}
+.notice strong{display:block;margin-bottom:4px}
+.senior-card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px;margin:18px 0 26px;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,380px);gap:18px;align-items:center}
+.senior-card h2{font-size:26px;line-height:1.25;margin:0 0 8px;color:var(--green)}
+.senior-card p{margin:6px 0}
+.senior-video-thumb{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#e8eee9}
+.big-button{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:54px;padding:12px 18px;border:0;border-radius:13px;background:var(--green);color:#fff;font-weight:800;text-decoration:none;cursor:pointer}
+.big-button.secondary{background:#e8f1eb;color:var(--green);border:2px solid #bfd2c6}
+.video-box{width:100%;aspect-ratio:16/9;margin-top:12px;background:#111;border-radius:12px;overflow:hidden}
+.video-box iframe{width:100%;height:100%;border:0}
+.section-title{font-size:clamp(24px,3vw,32px);margin:22px 0 10px;color:var(--green)}
+.controls{display:grid;grid-template-columns:minmax(220px,1.3fr) minmax(190px,.7fr);gap:12px;margin:12px 0 18px}
+.field label{display:block;font-weight:800;margin:0 0 7px}
+.field input,.field select{width:100%;min-height:58px;padding:12px 14px;border:2px solid #aebfb4;border-radius:12px;background:white;color:var(--ink);font-size:19px}
+.count{font-weight:700;color:var(--muted);margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 3px 12px rgba(23,63,52,.06);min-width:0}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.number{font-size:15px;font-weight:800;color:var(--muted)}
+.level{display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;background:var(--mint);color:var(--green);font-size:16px;font-weight:800}
+.card h3{font-size:25px;line-height:1.22;margin:12px 0 4px;color:#142d24}
+.meta{font-size:18px;color:var(--muted);margin:0 0 12px}
+.demo{display:block;width:100%;height:260px;object-fit:contain;background:#f3f6f3;border:1px solid #e1e8e3;border-radius:13px}
+.demo-caption{font-size:15px;color:var(--muted);margin:7px 0 12px}
+.video-action{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:12px 0}
+.video-action .big-button{width:100%}
+.video-note{background:#eef5f0;color:#294b3d;padding:12px 13px;border-radius:11px;font-size:16px;margin:10px 0}
+.video-credit{font-size:14px;color:var(--muted);margin:7px 0}
+.details{border-top:1px solid #dce5df;margin-top:14px;padding-top:12px}
+.details summary{font-weight:800;color:var(--green);font-size:19px;cursor:pointer;min-height:46px;display:flex;align-items:center}
+.details p{margin:9px 0;font-size:18px}
+.footer{border-top:1px solid var(--line);margin-top:30px;padding-top:20px;color:var(--muted);font-size:16px}
+.empty{padding:20px;background:#fff;border-radius:12px}
+.small-source{font-size:14px;color:var(--muted)}
+body.high-contrast{--paper:#fff;--ink:#000;--muted:#222;--line:#555;--green:#002d20;--green2:#003d2d;--mint:#e5f2e7}
+body.large-text{--font:22px}
+@media(max-width:760px){.senior-card{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr}.demo{height:230px}.wrap{padding:18px 13px 52px}.card{padding:16px}}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand">RENOVARE</div>
+    <h1>BIBLIOTECA MINI BAND</h1>
+    <p>Exercícios explicados com clareza. Consulte pelo celular ou computador, no seu ritmo.</p>
+    <div class="top-actions">
+      <button class="access-btn" id="increaseText" type="button" aria-label="Aumentar tamanho das letras">A+ Aumentar letras</button>
+      <button class="access-btn" id="contrast" type="button">Alto contraste</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <p class="intro"><strong>Como usar:</strong> procure o exercício pelo nome ou escolha o nível. Toque em <strong>Ver como fazer</strong> para ler as instruções. Quando houver vídeo de pessoa demonstrando, use o botão <strong>Assistir demonstração</strong>.</p>
+  <div class="notice"><strong>Para alunos mais velhos e iniciantes</strong>Comece pelos exercícios classificados como Iniciante e use uma resistência leve. Os movimentos avançados, pranchas e saltos não são adequados para todas as pessoas. O professor deve escolher e adaptar cada exercício após observar equilíbrio, mobilidade, dor e condição física.</div>
+
+  <section class="senior-card" aria-labelledby="beginnerVideoTitle">
+    <div>
+      <h2 id="beginnerVideoTitle">Vídeo especial: iniciantes e pessoas mais velhas</h2>
+      <p>Uma aula completa de mini band apresentada pelo canal Yes2Next, que produz conteúdos para pessoas mais velhas e iniciantes. O vídeo inclui opções de movimentos sentados e em pé.</p>
+      <p><strong>Importante:</strong> a aula pode mostrar diferentes tipos de faixa elástica. Confira o equipamento usado antes de reproduzir o exercício com mini band.</p>
+      <button class="big-button" type="button" onclick="loadFeaturedVideo()">▶ Assistir aula de referência</button>
+      <p class="small-source">Fonte: Yes2Next · 25 Minute Mini Band Workout | Seniors, Beginners.</p>
+      <div id="featuredPlayer"></div>
+    </div>
+    <div>
+      <img class="senior-video-thumb" src="https://img.youtube.com/vi/9SqMlat6-aY/hqdefault.jpg" alt="Prévia do vídeo de exercícios para iniciantes e pessoas mais velhas" loading="lazy">
+    </div>
+  </section>
+
+  <h2 class="section-title">Encontre um exercício</h2>
+  <div class="controls">
+    <div class="field"><label for="search">Buscar pelo nome ou músculo</label><input id="search" type="search" placeholder="Ex.: glúteos, pernas, ombros…" autocomplete="off"></div>
+    <div class="field"><label for="level">Escolher dificuldade</label><select id="level"><option value="Iniciante" selected>Iniciante – começar por aqui</option><option value="">Todos os níveis</option><option value="Intermediário">Intermediário</option><option value="Avançado">Avançado</option></select></div>
+  </div>
+  <div class="field"><label for="category">Escolher região do corpo</label><select id="category"><option value="">Todas as regiões</option><option>Glúteos e quadril</option><option>Pernas</option><option>Core e abdômen</option><option>Membros superiores</option><option>Mobilidade e estabilidade</option><option>Funcional</option></select></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="cards" aria-label="Lista de exercícios"></section>
+
+  <div class="notice"><strong>Cuidados importantes</strong>Use uma mini band sem rasgos e com resistência adequada. Faça os movimentos devagar, sem prender a respiração. Interrompa se houver dor, tontura ou falta de ar. Para pessoas idosas, com histórico de quedas, dor ou limitações de movimento, a escolha deve ser feita com o profissional responsável.</div>
+  <div class="footer">
+    <strong>RENOVARE · Biblioteca Mini Band</strong><br>
+    Os vídeos de pessoas reais são incorporados do YouTube e precisam de conexão com a internet. As animações locais são ilustrações esquemáticas de apoio, não vídeos de pessoas reais nem avaliação técnica individual.<br><br>
+    <span class="small-source">Vídeos: Yes2Next, Redefining Strength e Workout With Roxanne. Os direitos dos vídeos permanecem com seus respectivos criadores.</span>
+  </div>
+</main>
+<script>
+const data=[
+['Abdução sentada','Iniciante','Glúteos e quadril','Glúteo médio','Sentado, coloque a faixa acima dos joelhos. Afaste os joelhos sem inclinar o tronco e retorne devagar.','2–3 séries de 12–15','Mantenha os pés apoiados e evite impulsos.'],
+['Ponte de glúteos','Iniciante','Glúteos e quadril','Glúteo máximo e core','Deitado, joelhos flexionados e faixa acima dos joelhos. Eleve o quadril contraindo os glúteos; desça com controle.','2–3 séries de 10–15','Evite arquear a lombar no topo.'],
+['Clamshell','Iniciante','Glúteos e quadril','Rotadores externos do quadril','Deitado de lado, joelhos flexionados e pés juntos. Abra o joelho superior sem girar a pelve.','2–3 séries de 12 por lado','Mantenha o quadril empilhado.'],
+['Abdução em pé','Iniciante','Glúteos e quadril','Glúteo médio','Com apoio estável, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e retorne.','2 séries de 10–12 por lado','Não incline o tronco.'],
+['Extensão de joelho sentada','Iniciante','Pernas','Quadríceps','Sentado em cadeira firme, posicione a faixa de forma segura conforme o ponto de ancoragem. Estenda o joelho e retorne lentamente.','2 séries de 10–12 por lado','Use resistência leve e não force a articulação.'],
+['Elevação de panturrilha','Iniciante','Pernas','Panturrilhas','Em pé, pés paralelos. Eleve os calcanhares, pause e desça lentamente. A faixa pode ficar acima dos joelhos para estimular alinhamento.','2–3 séries de 12–15','Use apoio se necessário.'],
+['Rotação externa de ombros','Iniciante','Membros superiores','Manguito rotador','Cotovelos junto ao tronco, faixa nas mãos. Afaste as mãos girando os ombros para fora e retorne.','2 séries de 12–15','Não afaste os cotovelos do corpo.'],
+['Pull apart','Iniciante','Membros superiores','Deltoides posteriores e parte superior das costas','Segure a faixa à frente na altura do peito. Afaste as mãos até aproximar as escápulas e retorne.','2 séries de 12–15','Mantenha ombros longe das orelhas.'],
+['Caminhada lateral','Intermediário','Glúteos e quadril','Glúteo médio','Faixa acima dos joelhos ou nos tornozelos. Flexione levemente quadris e joelhos e dê passos laterais controlados.','2–3 séries de 8–12 passos por lado','Não arraste os pés nem deixe os joelhos colapsarem.'],
+['Monster walk','Intermediário','Glúteos e quadril','Glúteos e estabilizadores do quadril','Faixa nos tornozelos ou acima dos joelhos. Em semiagachamento, caminhe à frente e para trás mantendo tensão.','2–3 séries de 8–10 passos','Mantenha base estável.'],
+['Agachamento com mini band','Intermediário','Pernas','Quadríceps e glúteos','Faixa acima dos joelhos. Afaste levemente os joelhos, sente o quadril para trás e agache; suba controlando.','3 séries de 10–12','Joelhos acompanham a direção dos pés.'],
+['Agachamento com pulsação','Intermediário','Pernas','Quadríceps e glúteos','Desça até amplitude confortável e faça pequenas flexões sem perder alinhamento; retorne à posição inicial.','2 séries de 10–12 pulsos','Não relaxe a tensão da faixa.'],
+['Coice em quatro apoios','Intermediário','Glúteos e quadril','Glúteo máximo','Em quatro apoios, faixa acima dos joelhos. Leve um pé para trás e para cima mantendo joelho flexionado; retorne.','2–3 séries de 10–12 por lado','Evite rodar a pelve ou arquear a lombar.'],
+['Fire hydrant','Intermediário','Glúteos e quadril','Glúteo médio','Em quatro apoios, eleve um joelho lateralmente sem deslocar o tronco e retorne com controle.','2–3 séries de 10–12 por lado','Mantenha a coluna neutra.'],
+['Afundo reverso','Intermediário','Pernas','Quadríceps e glúteos','Faixa acima dos joelhos. Dê um passo para trás, flexione os dois joelhos e retorne empurrando o chão.','2–3 séries de 8–10 por lado','Use apoio se precisar de equilíbrio.'],
+['Dead bug com resistência','Intermediário','Core e abdômen','Core profundo','Deitado, mantenha a lombar estável. Estenda braço e perna opostos contra a resistência sem perder o controle do tronco.','2 séries de 8–10 por lado','Reduza a amplitude se a lombar arquear.'],
+['Prancha com abertura de pernas','Intermediário','Core e abdômen','Core e glúteos','Em prancha alta ou antebraços, faixa acima dos joelhos ou nos tornozelos. Afaste uma perna lateralmente e alterne.','2 séries de 8–10 por lado','Evite balançar a pelve.'],
+['Rosca bíceps','Intermediário','Membros superiores','Bíceps','Com a faixa presa sob os pés ou segura nas mãos, flexione os cotovelos e retorne lentamente.','2–3 séries de 10–15','Mantenha cotovelos próximos ao tronco.'],
+['Extensão de tríceps','Intermediário','Membros superiores','Tríceps','Segure a faixa com tensão segura e estenda os cotovelos contra a resistência; retorne devagar.','2 séries de 10–12','Evite compensar com a lombar.'],
+['Desenvolvimento de ombros','Intermediário','Membros superiores','Deltoides','Com faixa sob os pés e mãos segurando as pontas, empurre as mãos para cima e retorne.','2 séries de 10–12','Use resistência leve e amplitude sem dor.'],
+['Ponte unilateral','Avançado','Glúteos e quadril','Glúteos e estabilizadores do core','Deitado, uma perna apoiada e outra elevada. Eleve o quadril sem deixar a pelve girar; desça controlando.','2–3 séries de 8–10 por lado','Comece sem faixa se necessário.'],
+['Agachamento unilateral assistido','Avançado','Pernas','Quadríceps e glúteos','Com apoio firme, realize agachamento em uma perna até amplitude controlada. A faixa acima dos joelhos pode dar feedback de alinhamento.','2 séries de 6–8 por lado','Priorize estabilidade; não force profundidade.'],
+['Afundo cruzado','Avançado','Pernas','Glúteos e quadríceps','Leve uma perna diagonalmente para trás, flexione os joelhos e retorne. Mantenha a pelve estável.','2–3 séries de 8 por lado','Use amplitude confortável.'],
+['Agachamento com salto','Avançado','Funcional','Quadríceps, glúteos e panturrilhas','Com faixa acima dos joelhos, faça agachamento e salte baixo; aterrisse suavemente e estabilize.','2 séries de 6–8','Somente para alunos aptos a saltar e aterrissar com controle.'],
+['Prancha com abertura dinâmica','Avançado','Core e abdômen','Core e glúteos','Em prancha alta, afaste alternadamente os pés contra a faixa sem girar o quadril.','2 séries de 8–10 por lado','Regresse apoiando os joelhos.'],
+['Bear crawl com mini band','Avançado','Funcional','Core, ombros e quadril','Em quatro apoios com joelhos suspensos, avance mão e pé opostos em passos curtos mantendo o tronco estável.','2 séries de 6–8 passos','Comece sem faixa e em percurso curto.'],
+['Stiff unilateral','Avançado','Pernas','Posterior de coxa e glúteos','Em uma perna, incline o tronco à frente enquanto a outra perna vai para trás. Retorne contraindo o glúteo.','2 séries de 8 por lado','Use apoio e faixa apenas se a montagem for segura.'],
+['Afundo lateral','Avançado','Pernas','Adutores e glúteos','Dê um passo amplo para o lado, flexione o joelho dessa perna e mantenha a outra estendida; retorne.','2–3 séries de 8 por lado','Mantenha o pé apoiado e o joelho alinhado.'],
+['Abdução de quadril deitado','Iniciante','Glúteos e quadril','Glúteo médio','Deitado de lado, faixa acima dos joelhos ou tornozelos. Eleve a perna superior sem girar o pé para cima.','2 séries de 12 por lado','Evite inclinar a pelve para trás.'],
+['Extensão de quadril em pé','Iniciante','Glúteos e quadril','Glúteo máximo','Com apoio, faixa nos tornozelos. Leve uma perna para trás sem arquear a lombar e retorne.','2 séries de 10–12 por lado','Movimento curto e controlado.'],
+['Marcha com mini band','Iniciante','Mobilidade e estabilidade','Flexores do quadril e core','Faixa acima dos joelhos. Eleve alternadamente os joelhos mantendo tronco ereto e tensão leve.','2 séries de 30–40 segundos','Use apoio próximo se necessário.'],
+['Passo diagonal','Intermediário','Glúteos e quadril','Glúteos e estabilizadores','Com faixa nos tornozelos, dê passos diagonais à frente e retorne mantendo joelhos alinhados.','2 séries de 8 passos por direção','Evite cruzar os pés.'],
+['Ponte com abdução','Intermediário','Glúteos e quadril','Glúteo máximo e médio','Na ponte, mantenha quadril elevado e abra os joelhos contra a faixa; feche sem perder a posição.','2–3 séries de 10–12','Não deixe o quadril cair.'],
+['Ponte com marcha','Intermediário','Core e abdômen','Glúteos e core','Mantenha a ponte elevada e retire um pé do chão por vez, alternando sem inclinar a pelve.','2 séries de 8 por lado','Regresse para ponte bilateral.'],
+['Agachamento isométrico','Intermediário','Pernas','Quadríceps e glúteos','Desça até uma posição confortável e sustente, mantendo pressão suave dos joelhos contra a faixa.','2–3 séries de 20–30 segundos','Respire continuamente.'],
+['Abdução em quatro apoios com extensão','Intermediário','Glúteos e quadril','Glúteos','Em quatro apoios, abra o joelho e estenda parcialmente a perna; retorne com controle.','2 séries de 8–10 por lado','Evite rotação do tronco.'],
+['Prancha lateral com abdução','Avançado','Core e abdômen','Oblíquos e glúteo médio','Em prancha lateral adaptada ou completa, eleve a perna superior contra a faixa e retorne.','2 séries de 6–8 por lado','Faça a versão com joelho apoiado se necessário.'],
+['Mountain climber com faixa','Avançado','Funcional','Core e flexores do quadril','Em prancha alta, alterne joelhos em direção ao peito mantendo a faixa nos pés ou tornozelos e o tronco firme.','2 séries de 20–30 segundos','Não deixe a lombar afundar.'],
+['Flexão de braço com faixa','Avançado','Membros superiores','Peitoral, tríceps e core','A faixa pode ser posicionada nas costas e segura sob as mãos, somente se estável. Faça flexão controlada.','2 séries de 6–10','Use versão com joelhos apoiados e confira a faixa.'],
+['Remada sentada com faixa','Iniciante','Membros superiores','Costas e bíceps','Sentado, passe a faixa pelos pés com pegada firme. Puxe cotovelos para trás e retorne lentamente.','2–3 séries de 12','Não arredonde a lombar; confira a fixação.'],
+['Remada alta aberta','Intermediário','Membros superiores','Deltoides posteriores e costas','Segure a faixa à frente e puxe as mãos para trás e para fora, aproximando as escápulas.','2 séries de 12','Evite elevar os ombros.'],
+['Press de peito sentado','Intermediário','Membros superiores','Peitoral e tríceps','Passe a faixa atrás das costas, segure as pontas e empurre as mãos à frente; retorne controlando.','2 séries de 10–12','Não use faixa danificada ou escorregadia.'],
+['Elevação lateral de braços','Intermediário','Membros superiores','Deltoides','Com faixa sob os pés e mãos segurando as pontas, eleve os braços lateralmente até amplitude confortável.','2 séries de 10','Mantenha cotovelos levemente flexionados.'],
+['Rotação de tronco em pé','Intermediário','Core e abdômen','Oblíquos','Segure a faixa com tensão leve e gire o tronco em amplitude controlada, mantendo quadris estáveis.','2 séries de 10 por lado','Não force a rotação lombar.'],
+['Passada lateral em semiagachamento','Intermediário','Funcional','Glúteos e quadríceps','Com faixa acima dos joelhos, mantenha semiagachamento e alterne passos laterais mantendo a tensão.','2 séries de 8 passos por lado','Tronco estável e passos curtos.'],
+['Agachamento com elevação de joelho','Avançado','Funcional','Glúteos, quadríceps e core','Faça um agachamento e, ao subir, eleve um joelho contra a resistência. Alterne os lados.','2 séries de 8 por lado','Controle o equilíbrio antes de acelerar.'],
+['Skater step com faixa','Avançado','Funcional','Glúteos e estabilizadores','Faça deslocamentos laterais alternados com aterrissagem controlada, mantendo a faixa nos tornozelos.','2 séries de 20 segundos','Comece sem salto.'],
+['Agachamento sumô com faixa','Intermediário','Pernas','Adutores e glúteos','Pés afastados e pontas levemente abertas, faixa acima dos joelhos. Agache mantendo joelhos alinhados.','3 séries de 10–12','Não force a abertura dos pés.'],
+['Abdução em pé com pausa','Intermediário','Glúteos e quadril','Glúteo médio','Afaste a perna lateralmente contra a faixa, segure 2 segundos e retorne lentamente.','2 séries de 10 por lado','Evite inclinar o tronco.'],
+['Agachamento lateral alternado','Avançado','Funcional','Quadríceps, adutores e glúteos','Alterne agachamentos laterais de um lado para o outro, mantendo controle e resistência da faixa.','2 séries de 8 por lado','Reduza a amplitude se perder alinhamento.'],
+['Prancha com toque no ombro','Avançado','Core e abdômen','Core e estabilizadores dos ombros','Em prancha alta, toque uma mão no ombro oposto alternadamente sem balançar a pelve. A faixa pode ficar acima dos joelhos para desafio adicional.','2 séries de 8–12 toques','Afaste os pés para ampliar a base.']
+];
+const videoMap={
+  'Abdução sentada':{id:'FcKExejUP4U',start:126,creator:'Redefining Strength',title:'Seated Abductions'},
+  'Ponte de glúteos':{id:'FcKExejUP4U',start:99,creator:'Redefining Strength',title:'Mini Band Glute Bridge'},
+  'Clamshell':{id:'FcKExejUP4U',start:86,creator:'Redefining Strength',title:'Clams'},
+  'Caminhada lateral':{id:'FcKExejUP4U',start:229,creator:'Redefining Strength',title:'Side Shuffle'},
+  'Monster walk':{id:'FcKExejUP4U',start:218,creator:'Redefining Strength',title:'Monster Walks'},
+  'Coice em quatro apoios':{id:'FcKExejUP4U',start:71,creator:'Redefining Strength',title:'Donkey Kicks'},
+  'Fire hydrant':{id:'FcKExejUP4U',start:54,creator:'Redefining Strength',title:'Fire Hydrants'},
+  'Prancha com abertura de pernas':{id:'FcKExejUP4U',start:45,creator:'Redefining Strength',title:'Plank Jacks'},
+  'Ponte unilateral':{id:'FcKExejUP4U',start:141,creator:'Redefining Strength',title:'Single Leg Glute Bridge'},
+  'Abdução de quadril deitado':{id:'FcKExejUP4U',start:182,creator:'Redefining Strength',title:'Lying Side Raise'},
+  'Ponte com abdução':{id:'FcKExejUP4U',start:112,creator:'Redefining Strength',title:'Bridge Abductions'},
+  'Prancha lateral com abdução':{id:'FcKExejUP4U',start:206,creator:'Redefining Strength',title:'Side Plank Leg Raise'},
+  'Elevação lateral de braços':{id:'FcKExejUP4U',start:300,creator:'Redefining Strength',title:'Lateral Raises'},
+  'Agachamento com mini band':{id:'hmZwB6-JKQc',start:926,creator:'Workout With Roxanne',title:'Banded Squats'},
+  'Mountain climber com faixa':{id:'hmZwB6-JKQc',start:624,creator:'Workout With Roxanne',title:'Slow Climbers'},
+  'Agachamento lateral alternado':{id:'hmZwB6-JKQc',start:1227,creator:'Workout With Roxanne',title:'Squat Alternating Side Walk'},
+  'Prancha com toque no ombro':{id:'hmZwB6-JKQc',start:1409,creator:'Workout With Roxanne',title:'Shoulder Tap to Knee Hover'}
+};
+function slug(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+const cards=document.getElementById('cards'),search=document.getElementById('search'),level=document.getElementById('level'),category=document.getElementById('category');
+function videoHTML(v,name){return `<div class="video-box"><iframe loading="lazy" title="Demonstração em vídeo de ${name} por ${v.creator}" src="https://www.youtube-nocookie.com/embed/${v.id}?start=${v.start}&rel=0&playsinline=1" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p class="video-credit">Vídeo original: ${v.creator} · trecho: ${v.title}. Reprodução hospedada pelo YouTube.</p>`}
+function openCardVideo(btn){const card=btn.closest('.card');const box=card.querySelector('.human-player');const v=videoMap[btn.dataset.name];if(!v||!box)return;box.innerHTML=videoHTML(v,btn.dataset.name);box.hidden=false;btn.hidden=true;box.scrollIntoView({behavior:'smooth',block:'nearest'});}
+function loadFeaturedVideo(){const box=document.getElementById('featuredPlayer');box.innerHTML=videoHTML({id:'9SqMlat6-aY',start:0,creator:'Yes2Next',title:'aula completa para seniors e beginners'},'aula para iniciantes e pessoas mais velhas');}
+function render(){
+ const q=search.value.toLocaleLowerCase('pt-BR'),l=level.value,c=category.value;
+ const filtered=data.filter(x=>(!l||x[1]===l)&&(!c||x[2]===c)&&x.join(' ').toLocaleLowerCase('pt-BR').includes(q));
+ document.getElementById('count').textContent=`${filtered.length} exercício(s) encontrado(s) de ${data.length}. Os iniciantes aparecem primeiro por padrão.`;
+ cards.innerHTML=filtered.map(x=>{
+  const number=String(data.indexOf(x)+1).padStart(2,'0');
+  const v=videoMap[x[0]];
+  const human=v?`<div class="video-action"><button class="big-button" type="button" data-name="${x[0]}" onclick="openCardVideo(this)">▶ Assistir pessoa demonstrando</button></div><div class="human-player" hidden></div>`:`<div class="video-note"><strong>Vídeo com pessoa real ainda não localizado para este movimento.</strong><br>Veja a animação ilustrativa e leia o passo a passo. O professor pode demonstrar pessoalmente a execução.</div>`;
+  return `<article class="card"><div class="card-head"><span class="number">EXERCÍCIO ${number}</span><span class="level">${x[1]}</span></div><h3>${x[0]}</h3><p class="meta">${x[2]} · ${x[3]}</p><img class="demo" loading="lazy" src="assets/exercises/${slug(x[0])}.gif" alt="Animação ilustrativa do exercício ${x[0]}" onerror="this.alt='Animação ilustrativa indisponível';this.style.display='none';this.nextElementSibling.hidden=false"><p class="demo-caption" hidden>Esta animação não carregou. Consulte as orientações abaixo.</p>${human}<details class="details"><summary>Ver como fazer e orientações</summary><p><strong>Como executar:</strong> ${x[4]}</p><p><strong>Volume sugerido:</strong> ${x[5]}</p><p><strong>Cuidados:</strong> ${x[6]}</p></details></article>`;
+ }).join('')||'<p class="empty">Não encontramos exercícios com esses filtros. Tente limpar a busca ou escolher outra região.</p>';
+}
+[search,level,category].forEach(el=>el.addEventListener('input',render));
+document.getElementById('increaseText').addEventListener('click',()=>document.body.classList.toggle('large-text'));
+document.getElementById('contrast').addEventListener('click',()=>document.body.classList.toggle('high-contrast'));
+render();
+</script>
+</body></html>
